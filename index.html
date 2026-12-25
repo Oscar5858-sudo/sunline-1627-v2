@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SUNLINE — Good News, in 3D</title>
+  <meta name="description" content="Explore verified good news from around the world inside a 3D Dawn Earth experience built for poidh Base bounty #1627.">
+  <meta name="theme-color" content="#050811">
+
+  <!-- Open Graph / Social Card (1200x630 og.png — update to absolute HTTPS URL once deployed) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SUNLINE">
+  <meta property="og:title" content="SUNLINE — Good News, in 3D">
+  <meta property="og:description" content="A 3D scrollytelling feed of verified good news from live public RSS feeds. Built for poidh Base bounty #1627.">
+  <meta property="og:url" content="https://oscar5858-sudo.github.io/sunline-1627/">
+  <meta property="og:image" content="https://oscar5858-sudo.github.io/sunline-1627/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SUNLINE — orbital view of Earth at sunrise with golden terminator and cyan atmosphere glow">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SUNLINE — Good News, in 3D">
+  <meta name="twitter:description" content="A 3D scrollytelling feed of verified good news from live public RSS feeds. Built for poidh Base bounty #1627.">
+  <meta name="twitter:image" content="https://oscar5858-sudo.github.io/sunline-1627/og.png">
+
+  <link rel="canonical" href="https://oscar5858-sudo.github.io/sunline-1627/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "SUNLINE",
+    "applicationCategory": "NewsApplication",
+    "operatingSystem": "All",
+    "description": "A 3D scrollytelling feed of verified good news from live public RSS feeds, built for poidh Base bounty #1627.",
+    "license": "https://opensource.org/licenses/MIT",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <!-- Self-hosted ESM importmap (zero external CDN dependency) -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three/build/three.module.js",
+      "three/addons/": "./vendor/three/examples/jsm/",
+      "gsap": "./vendor/gsap/index.js",
+      "gsap/ScrollTrigger": "./vendor/gsap/ScrollTrigger.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="scrollBar" class="scroll-bar" aria-hidden="true"></div>
+  <div class="bg-fallback" aria-hidden="true"></div>
+  <canvas id="bgCanvas" aria-label="Interactive floating 3D political Earth globe and Signal Prism"></canvas>
+  <div id="globePinLayer" class="globe-pin-layer" aria-label="Interactive Earth region pins"></div>
+  <div class="cosmos-scrim" aria-hidden="true"></div>
+
+  <!-- 3-Zone Top Navigation Bar -->
+  <header class="topbar">
+    <a class="brand" href="#hero">SUNLINE</a>
+    <nav class="topnav" aria-label="Primary">
+      <a href="#hero" data-nav="hero" class="active">Horizon</a>
+      <a href="#regions" data-nav="regions">Regions</a>
+      <a href="#signal" data-nav="signal">Signal</a>
+      <a href="#feed" data-nav="feed">Feed</a>
+      <a href="#capabilities" data-nav="capabilities">Capabilities</a>
+    </nav>
+    <div class="topbar-action">
+      <button id="openSubmitBtn" class="btn btn-primary btn-sm" type="button">Share story</button>
+    </div>
+  </header>
+
+  <!-- Smooth-scroll Chapter Dots -->
+  <nav class="chapter-dots" aria-label="Chapters">
+    <button class="chapter-dot active" type="button" data-scroll="hero" aria-label="Jump to Horizon">
+      <span class="chapter-dot-label">Horizon</span>
+      <span class="chapter-dot-mark" aria-hidden="true"></span>
+    </button>
+    <button class="chapter-dot" type="button" data-scroll="regions" aria-label="Jump to Regions">
+      <span class="chapter-dot-label">Regions</span>
+      <span class="chapter-dot-mark" aria-hidden="true"></span>
+    </button>
+    <button class="chapter-dot" type="button" data-scroll="signal" aria-label="Jump to Signal Prism">
+      <span class="chapter-dot-label">Signal</span>
+      <span class="chapter-dot-mark" aria-hidden="true"></span>
+    </button>
+    <button class="chapter-dot" type="button" data-scroll="feed" aria-label="Jump to Feed">
+      <span class="chapter-dot-label">Feed</span>
+      <span class="chapter-dot-mark" aria-hidden="true"></span>
+    </button>
+    <button class="chapter-dot" type="button" data-scroll="capabilities" aria-label="Jump to Capabilities">
+      <span class="chapter-dot-label">Capabilities</span>
+      <span class="chapter-dot-mark" aria-hidden="true"></span>
+    </button>
+  </nav>
+
+  <main>
+    <!-- Chapter 1: Hero -->
+    <section id="hero" class="chapter hero">
+      <div class="hero-copy">
+        <p class="eyebrow">poidh Base bounty #1627 · Real public RSS feeds</p>
+        <h1>Follow the sunrise of human progress</h1>
+        <p class="hero-lead">
+          SUNLINE tracks constructive breakthroughs, community rescues, and scientific milestones across the globe—filtered free of clickbait and rendered in live WebGL.
+        </p>
+        <p id="heroStats" class="hero-stats">Loading live feed…</p>
+        <div class="pin-legend" aria-label="Globe marker legend">
+          <span class="pin-legend-item"><span class="pulse-dot pulse-dot-existing" aria-hidden="true"></span><span id="legendLocated">Story locations</span></span>
+          <span class="pin-legend-item"><span class="pulse-dot pulse-dot-new" aria-hidden="true"></span><span id="legendNew">New in 6h update</span></span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#feed">Explore the feed</a>
+          <a class="hero-link" href="https://poidh.xyz/base/bounty/1627" target="_blank" rel="noopener noreferrer">View bounty #1627</a>
+        </div>
+        <p class="drag-hint">Drag anywhere to orbit the 3D globe · Tap a beacon · Scroll to travel</p>
+      </div>
+    </section>
+
+    <!-- Chapter 2: Global Regions -->
+    <section id="regions" class="chapter regions-chapter">
+      <div class="regions-spacer" aria-hidden="true"></div>
+      <div class="chapter-panel">
+        <p class="eyebrow">01. Global Coverage</p>
+        <h2>Four regions across Earth</h2>
+        <p class="lead">Select a region or tap a pin on the globe to inspect verified stories tagged from that part of the world.</p>
+
+        <div id="regionList" class="region-list" role="tablist" aria-label="Regions"></div>
+        <p id="regionActiveDesc" class="region-active-desc"></p>
+
+        <button id="viewRegionFeedBtn" class="btn btn-secondary" type="button">Filter feed to Americas</button>
+      </div>
+    </section>
+
+    <!-- Chapter 3: Refractive 3D Signal Prism -->
+    <section id="signal" class="chapter signal-chapter">
+      <div class="chapter-panel">
+        <p class="eyebrow">02. Noise Rejection</p>
+        <h2>Refracting real signal from outrage noise</h2>
+        <p class="lead">Every six hours, our zero-dependency Node script strips tracking parameters, checks links, and drops negative, all-caps, and clickbait items before publication.</p>
+
+        <div class="segmented" role="group" aria-label="Prism inspection mode">
+          <button id="prismSignalBtn" class="seg-btn active" type="button" data-mode="signal" aria-pressed="true">Verified signal</button>
+          <button id="prismNoiseBtn" class="seg-btn" type="button" data-mode="noise" aria-pressed="false">Rejected noise</button>
+        </div>
+
+        <div class="prism-metrics">
+          <div>
+            <div id="metricFetched" class="prism-metric-val">—</div>
+            <div class="prism-metric-label">RSS items scanned</div>
+          </div>
+          <div>
+            <div id="metricVerified" class="prism-metric-val">—</div>
+            <div class="prism-metric-label">Verified stories</div>
+          </div>
+          <div>
+            <div id="metricRejected" class="prism-metric-val">—</div>
+            <div class="prism-metric-label">Filtered out</div>
+          </div>
+        </div>
+
+        <ul id="prismSampleList" class="prism-sample-list"></ul>
+      </div>
+      <div class="regions-spacer" aria-hidden="true"></div>
+    </section>
+
+    <!-- Chapter 4: Interactive Good News Feed -->
+    <section id="feed" class="chapter feed-chapter">
+      <div class="feed-header">
+        <div>
+          <p class="eyebrow">03. Live Feed</p>
+          <h2>Verified good news</h2>
+          <p id="feedMeta" class="feed-header-sub">Loading stories…</p>
+        </div>
+        <div class="feed-header-actions">
+          <div class="segmented view-switch" role="group" aria-label="Feed timeframe">
+            <button id="viewLiveBtn" class="seg-btn active" type="button" data-view="live" aria-pressed="true">Live feed</button>
+            <button id="viewArchiveBtn" class="seg-btn" type="button" data-view="archive" aria-pressed="false">20-year archive</button>
+          </div>
+          <button id="refreshFeedBtn" class="btn btn-secondary btn-sm" type="button">Refresh</button>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div id="categoryTabs" class="category-tabs" role="tablist" aria-label="Story categories"></div>
+        <div class="filter-controls">
+          <div class="search-wrap">
+            <input id="searchInput" class="field-input" type="search" placeholder="Search headlines, sources, or topics…" aria-label="Search stories">
+            <button id="clearSearchBtn" class="search-clear" type="button" aria-label="Clear search">Clear</button>
+          </div>
+          <select id="regionSelect" class="field-select" aria-label="Filter by region">
+            <option value="All">All regions</option>
+            <option value="Americas">Americas</option>
+            <option value="Europe">Europe</option>
+            <option value="Africa">Africa</option>
+            <option value="Asia-Pacific">Asia-Pacific</option>
+            <option value="Global">Global</option>
+          </select>
+          <select id="eraSelect" class="field-select" aria-label="Filter archive by era" hidden>
+            <option value="All">All years (2006–2026)</option>
+            <option value="2021-2026">2021–2026</option>
+            <option value="2016-2020">2016–2020</option>
+            <option value="2011-2015">2011–2015</option>
+            <option value="2006-2010">2006–2010</option>
+          </select>
+          <select id="sortSelect" class="field-select" aria-label="Sort stories">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="score">Highest score</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="storiesGrid" class="stories-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- Chapter 5: Dedicated Platform Capabilities Directory -->
+    <section id="capabilities" class="chapter capabilities-chapter">
+      <div class="capabilities-header">
+        <div>
+          <p class="eyebrow">04. Platform Capabilities</p>
+          <h2>Everything SUNLINE can do</h2>
+          <p class="capabilities-lead">
+            A complete summary of the live data pipeline, 3D cartographic engine, 20-year verified archive, filtering safeguards, and reader tools built for poidh Base bounty #1627.
+          </p>
+        </div>
+        <a class="btn btn-secondary btn-sm" href="https://poidh.xyz/base/bounty/1627" target="_blank" rel="noopener noreferrer">View bounty #1627</a>
+      </div>
+
+      <div class="capabilities-grid">
+        <article class="capability-item">
+          <span class="capability-num">01</span>
+          <h3>Interactive 3D Cartographic Globe</h3>
+          <p>Full 360° rotating PBR Earth with deep midnight-sapphire oceans catching moving light, satin-matte continents, ivory hairline borders, equatorial graticule, drifting cirrus clouds, dual brushed-brass orbital rings, and scroll-driven zoom and fade.</p>
+          <a class="capability-link" href="#hero">Orbit the globe</a>
+        </article>
+
+        <article class="capability-item">
+          <span class="capability-num">02</span>
+          <h3>Live Geocoded Blinking Story Pins</h3>
+          <p>Stories are geocoded by real city, country, and agency names onto the 3D sphere. Tapping any pin opens its story directly or filters the feed. Items added during the latest 6-hour update blink with a brighter gold and coral double ring.</p>
+          <a class="capability-link" href="#regions">Explore regions</a>
+        </article>
+
+        <article class="capability-item">
+          <span class="capability-num">03</span>
+          <h3>Automated 8-Feed RSS Pipeline</h3>
+          <p>Zero-dependency Node.js fetcher pulling real headlines from Good News Network, Reasons to be Cheerful, Good Good Good, The Optimist Daily, Our World in Data, ScienceDaily, NASA, and ESA Space—refreshed automatically every 6 hours.</p>
+          <a class="capability-link" href="#feed">Browse live feed</a>
+        </article>
+
+        <article class="capability-item">
+          <span class="capability-num">04</span>
+          <h3>20-Year Verified Archive (2006–2026)</h3>
+          <p>26 landmark human-progress milestones spanning every year from 2006 to 2026 across all continents—sourced via the Wikipedia REST API with canonical URLs, real Wikimedia Commons photography, era filtering, and oldest/newest/score sorting.</p>
+          <button id="capOpenArchiveBtn" class="capability-link" type="button">Open 20-year archive</button>
+        </article>
+
+        <article class="capability-item">
+          <span class="capability-num">05</span>
+          <h3>Noise Rejection &amp; Anti-Clickbait Prism</h3>
+          <p>Every scanned item passes checks that strip tracking parameters (utm_*, fbclid, gclid), verify links, drop all-caps and clickbait phrasing, and block crisis/negative keywords—visualized interactively in the 3D Signal Prism chapter.</p>
+          <a class="capability-link" href="#signal">Inspect Signal Prism</a>
+        </article>
+
+        <article class="capability-item">
+          <span class="capability-num">06</span>
+          <h3>Real Source Photos &amp; Attribution</h3>
+          <p>Both live stories and 20-year archive milestones display authentic publisher or Wikimedia photos with lazy loading, referrer privacy protection, graceful error handling, and explicit source attribution captions inside the reader modal.</p>
+          <a class="capability-link" href="#feed">View photo feed</a>
+        </article>
+
+        <article class="capability-item">
+          <span class="capability-num">07</span>
+          <h3>Shareable Deep Links &amp; Dynamic OG Cards</h3>
+          <p>Every live story (s-*) and archive milestone (a-*) has a unique ?story=&lt;id&gt; URL. server.js injects story-specific Open Graph and Twitter meta tags (title, summary, real image), paired with one-tap X, Farcaster, and Copy link sharing.</p>
+          <a class="capability-link" href="#feed">Open a story to share</a>
+        </article>
+
+        <article class="capability-item">
+          <span class="capability-num">08</span>
+          <h3>Morning Bookmarks, Search &amp; Submissions</h3>
+          <p>Save stories locally without login (Saved tab via localStorage), search headlines/places/years instantly, filter by category, region, or era, and submit community headlines through a live anti-clickbait pre-check (GitHub Issue or JSON export).</p>
+          <button id="capOpenSubmitBtn" class="capability-link" type="button">Submit a good story</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Built for poidh Base bounty #1627 · MIT Licensed · Stories belong to their publishers.</span>
+    <div class="footer-links">
+      <a href="https://poidh.xyz/base/bounty/1627" target="_blank" rel="noopener noreferrer">Bounty #1627</a>
+      <a id="repoLink" href="https://github.com/Oscar5858-sudo/sunline-1627" target="_blank" rel="noopener noreferrer">Source repository</a>
+      <button id="backToTopBtn" type="button">Back to top</button>
+    </div>
+  </footer>
+
+  <!-- Compact Collapsible Bottom 3D Control Dock -->
+  <div id="dockWrap" class="dock-wrap">
+    <button id="dockToggleBtn" class="dock-toggle" type="button" aria-expanded="true">Hide controls</button>
+    <div class="dock-bar" role="toolbar" aria-label="3D viewport controls">
+      <button id="orbitToggleBtn" class="dock-btn" type="button" aria-pressed="false">Pause orbit</button>
+      <button id="nextRegionBtn" class="dock-btn" type="button">Next region</button>
+      <button id="resetCameraBtn" class="dock-btn" type="button">Reset view</button>
+      <span class="dock-sep" aria-hidden="true"></span>
+      <button id="motionToggleBtn" class="dock-btn" type="button" aria-pressed="true">Motion on</button>
+    </div>
+  </div>
+
+  <!-- Story Reader Modal -->
+  <dialog id="storyDialog" aria-labelledby="storyDialogTitle">
+    <button id="closeStoryBtn" class="dialog-close" type="button" aria-label="Close story">×</button>
+    <p id="storyDialogMeta" class="story-meta"></p>
+    <h2 id="storyDialogTitle"></h2>
+    <figure id="storyDialogMedia" class="dialog-media" hidden>
+      <img id="storyDialogImg" src="" alt="" decoding="async" referrerpolicy="no-referrer">
+      <figcaption id="storyDialogCaption" class="dialog-caption"></figcaption>
+    </figure>
+    <p id="storyDialogSummary" class="dialog-body"></p>
+    <p id="storyDialogScore" class="story-meta"></p>
+    <div class="dialog-actions">
+      <a id="storyExternalLink" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">Read full story</a>
+      <button id="bookmarkStoryBtn" class="btn btn-secondary" type="button" aria-pressed="false">Save</button>
+      <button id="copyStoryLinkBtn" class="btn btn-secondary" type="button">Copy link</button>
+      <button id="shareXBtn" class="btn btn-ghost btn-sm" type="button" aria-label="Share on X">Share on X</button>
+      <button id="shareFarcasterBtn" class="btn btn-ghost btn-sm" type="button" aria-label="Share on Farcaster">Farcaster</button>
+    </div>
+  </dialog>
+
+  <!-- Submit a Good Story Modal -->
+  <dialog id="submitDialog" aria-labelledby="submitDialogTitle">
+    <button id="closeSubmitBtn" class="dialog-close" type="button" aria-label="Close submission form">×</button>
+    <h2 id="submitDialogTitle">Submit a good story</h2>
+    <p class="dialog-lead">
+      Share a constructive headline for review. Our client-side pre-check verifies link safety, strips tracking params, and screens out clickbait before you submit.
+    </p>
+    <form id="submitForm">
+      <div class="form-field">
+        <label for="subTitle">Headline</label>
+        <input id="subTitle" name="title" class="field-input" type="text" required maxlength="140" placeholder="e.g. City expands free evening transit for students">
+      </div>
+      <div class="form-field">
+        <label for="subUrl">Source URL</label>
+        <input id="subUrl" name="url" class="field-input" type="url" required placeholder="https://example.org/article">
+      </div>
+      <div class="form-field">
+        <label for="subRegion">Region</label>
+        <select id="subRegion" name="region" class="field-select">
+          <option value="Global">Global</option>
+          <option value="Americas">Americas</option>
+          <option value="Europe">Europe</option>
+          <option value="Africa">Africa</option>
+          <option value="Asia-Pacific">Asia-Pacific</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label for="subNote">Summary / Why it matters</label>
+        <textarea id="subNote" name="note" class="field-textarea" rows="3" maxlength="280" placeholder="One or two sentences describing the real-world outcome."></textarea>
+      </div>
+
+      <div class="precheck-box">
+        <p class="precheck-title">Anti-clickbait pre-check</p>
+        <ul id="precheckList" class="precheck-list"></ul>
+      </div>
+
+      <div class="dialog-actions">
+        <button id="submitIssueBtn" class="btn btn-primary" type="submit">Open GitHub issue</button>
+        <button id="copyJsonBtn" class="btn btn-secondary" type="button">Copy JSON</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

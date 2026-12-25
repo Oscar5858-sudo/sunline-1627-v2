@@ -1,0 +1,73 @@
+name: Update SUNLINE feed and deploy Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install runtime packages for static bundling
+        run: npm install --omit=dev
+
+      - name: Fetch verified RSS stories
+        run: node scripts/fetch-stories.mjs
+
+      - name: Ensure 1200x630 Open Graph image exists
+        run: |
+          if [ ! -f og.png ]; then
+            pip install pillow
+            python3 scripts/make-og.py
+          fi
+
+      - name: Commit fresh data/stories.json
+        run: |
+          git config user.name 'sunline-bot'
+          git config user.email 'sunline-bot@users.noreply.github.com'
+          git add data/stories.json
+          git diff --cached --quiet || (git commit -m 'chore: refresh verified stories' && git push)
+
+      - name: Assemble GitHub Pages site
+        run: |
+          rm -rf _site
+          mkdir -p _site/vendor/three/build _site/vendor/three/examples/jsm _site/vendor/gsap
+          cp index.html styles.css app.js scene.js political-globe.js prism.js og.png _site/
+          cp -r data _site/data
+          if [ -d assets ]; then cp -r assets _site/assets; fi
+          cp -r node_modules/three/build/* _site/vendor/three/build/
+          cp -r node_modules/three/examples/jsm/* _site/vendor/three/examples/jsm/
+          cp -r node_modules/gsap/* _site/vendor/gsap/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

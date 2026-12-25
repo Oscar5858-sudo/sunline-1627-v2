@@ -1,0 +1,527 @@
+{
+  "updated": "2026-12-25T14:37:02.594Z",
+  "span": "2006–2026",
+  "count": 26,
+  "stories": [
+    {
+      "id": "a-2026-artemis2",
+      "year": 2026,
+      "date": "2026-04-01T00:00:00.000Z",
+      "title": "Artemis II returns humanity to lunar orbit for the first time in over 50 years",
+      "summary": "Artemis II was an American spaceflight that flew a crew of four on a flyby of the Moon. It was the first crewed flight of the NASA-led Artemis program, the only beyond low Earth orbit (LEO) since Apollo 17 in 1972, and the only beyond LEO not part of the Apollo program. It was al",
+      "url": "https://en.wikipedia.org/wiki/Artemis_II",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Earthset_%28art002e009288%29.jpg/330px-Earthset_%28art002e009288%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Space",
+      "region": "Americas",
+      "location": {
+        "name": "Florida, USA",
+        "lat": 28.57,
+        "lon": -80.65
+      },
+      "score": 99,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2025-renewables",
+      "year": 2025,
+      "date": "2025-05-01T00:00:00.000Z",
+      "title": "Global renewable power records accelerate as clean solar & wind capacity expands",
+      "summary": "China is the world's top electricity producer from renewable energy sources. China installed over 430 GW of renewables in 2025, reaching a total installed renewable capacity of over 2.34 TW by the end of the year. The country aims to achieve peak emissions by 2030 and carbon neut",
+      "url": "https://en.wikipedia.org/wiki/Renewable_energy_in_China",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Wind_Farm_in_Guangling_County%2C_Shanxi.jpg/330px-Wind_Farm_in_Guangling_County%2C_Shanxi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Climate",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "China",
+        "lat": 35.86,
+        "lon": 104.2
+      },
+      "score": 94,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2024-alphafold",
+      "year": 2024,
+      "date": "2024-10-09T00:00:00.000Z",
+      "title": "AlphaFold protein-structure breakthrough honored with the Nobel Prize in Chemistry",
+      "summary": "AlphaFold is an artificial intelligence (AI) program developed by DeepMind, a subsidiary of Alphabet, which performs predictions of protein structure. It is designed using deep learning techniques.",
+      "url": "https://en.wikipedia.org/wiki/AlphaFold",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/T1044-alphafold3-layey-by-layer.gif/330px-T1044-alphafold3-layey-by-layer.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Science",
+      "region": "Europe",
+      "location": {
+        "name": "London, UK",
+        "lat": 51.51,
+        "lon": -0.13
+      },
+      "score": 98,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2024-change6",
+      "year": 2024,
+      "date": "2024-06-25T00:00:00.000Z",
+      "title": "Chang’e 6 returns the first-ever geological samples from the Moon’s far side",
+      "summary": "Chang'e 6 was the sixth robotic lunar exploration mission by the China National Space Administration (CNSA) and the second CNSA lunar sample-return mission. Like its predecessors in the Chinese Lunar Exploration Program, the spacecraft is named after the Chinese moon goddess Chan",
+      "url": "https://en.wikipedia.org/wiki/Chang'e_6",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/46/Chang%27e_6_lander_and_ascender.jpg/330px-Chang%27e_6_lander_and_ascender.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Space",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "Beijing, China",
+        "lat": 39.9,
+        "lon": 116.4
+      },
+      "score": 95,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2023-highseas",
+      "year": 2023,
+      "date": "2023-03-04T00:00:00.000Z",
+      "title": "UN reaches landmark High Seas Treaty to protect 30% of the world’s oceans",
+      "summary": "The Agreement under the United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction or BBNJ Agreement, commonly known as the High Seas Treaty, is a legally binding instrument for the ",
+      "url": "https://en.wikipedia.org/wiki/High_Seas_Treaty",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/High_Seas_Treaty_parties.svg/330px-High_Seas_Treaty_parties.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Wildlife",
+      "region": "Global",
+      "location": {
+        "name": "New York, USA",
+        "lat": 40.75,
+        "lon": -73.97
+      },
+      "score": 97,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2022-nif",
+      "year": 2022,
+      "date": "2022-12-05T00:00:00.000Z",
+      "title": "National Ignition Facility achieves historic net energy gain in nuclear fusion",
+      "summary": "The National Ignition Facility (NIF) is a laser-based inertial confinement fusion (ICF) research facility, located at Lawrence Livermore National Laboratory in Livermore, California, United States. NIF's mission is to achieve fusion ignition with high energy gain. It achieved the",
+      "url": "https://en.wikipedia.org/wiki/National_Ignition_Facility",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Exterior_patio_of_the_National_Ignition_Facility.jpg/330px-Exterior_patio_of_the_National_Ignition_Facility.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Science",
+      "region": "Americas",
+      "location": {
+        "name": "Livermore, USA",
+        "lat": 37.69,
+        "lon": -121.7
+      },
+      "score": 97,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2022-dart",
+      "year": 2022,
+      "date": "2022-09-26T00:00:00.000Z",
+      "title": "NASA’s DART mission successfully alters an asteroid’s orbit in planetary defense test",
+      "summary": "The Double Asteroid Redirection Test (DART) was a NASA space mission to test a method of planetary defense against near-Earth objects (NEOs). It was designed to assess how much a spacecraft impact can deflect an asteroid by hitting it head-on. The target asteroid, Dimorphos, is a",
+      "url": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Dart-poster3.jpg/330px-Dart-poster3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Space",
+      "region": "Americas",
+      "location": {
+        "name": "Maryland, USA",
+        "lat": 39.17,
+        "lon": -76.9
+      },
+      "score": 96,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2021-jwst",
+      "year": 2021,
+      "date": "2021-12-25T00:00:00.000Z",
+      "title": "James Webb Space Telescope launches to unlock the early universe",
+      "summary": "The James Webb Space Telescope (JWST) is a space telescope designed to conduct infrared astronomy. It is the largest telescope in space, and is equipped with high-resolution and high-sensitivity instruments, allowing it to view objects too old, distant, or faint for the Hubble Sp",
+      "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/JWST_spacecraft_model_3.png/330px-JWST_spacecraft_model_3.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Space",
+      "region": "Americas",
+      "location": {
+        "name": "Kourou, French Guiana",
+        "lat": 5.24,
+        "lon": -52.77
+      },
+      "score": 99,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2021-malaria-vaccine",
+      "year": 2021,
+      "date": "2021-10-06T00:00:00.000Z",
+      "title": "WHO recommends the world’s first malaria vaccine (RTS,S) for widespread use",
+      "summary": "RTS,S/AS01 is a recombinant protein-based malaria vaccine. It is one of two malaria vaccines approved. As of April 2022, the vaccine has been given to 1 million children living in areas with moderate-to-high malaria transmission, with millions more doses to be provided as the vac",
+      "url": "https://en.wikipedia.org/wiki/RTS%2CS",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/RTS%2CS_bring_your_child_for_malaria_vaccination.jpg/330px-RTS%2CS_bring_your_child_for_malaria_vaccination.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Health",
+      "region": "Africa",
+      "location": {
+        "name": "Accra, Ghana",
+        "lat": 5.6,
+        "lon": -0.19
+      },
+      "score": 98,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2020-polio-africa",
+      "year": 2020,
+      "date": "2020-08-25T00:00:00.000Z",
+      "title": "WHO certifies the entire African region free of wild poliovirus",
+      "summary": "Polio eradication, the goal of permanent global cessation of circulation of the poliovirus and hence elimination of the poliomyelitis (polio) it causes, is the aim of a multinational public health effort begun in 1988, led by the World Health Organization (WHO), the United Nation",
+      "url": "https://en.wikipedia.org/wiki/Polio_eradication",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Vaccination-polio-india.jpg/330px-Vaccination-polio-india.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Health",
+      "region": "Africa",
+      "location": {
+        "name": "Abuja, Nigeria",
+        "lat": 9.08,
+        "lon": 7.4
+      },
+      "score": 99,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2019-eht",
+      "year": 2019,
+      "date": "2019-04-10T00:00:00.000Z",
+      "title": "Event Horizon Telescope reveals the first direct image of a black hole",
+      "summary": "The Event Horizon Telescope (EHT) is a telescope array consisting of a global network of radio telescopes. The EHT project combines data from several very-long-baseline interferometry (VLBI) stations around Earth, which form a combined array with an angular resolution sufficient ",
+      "url": "https://en.wikipedia.org/wiki/Event_Horizon_Telescope",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Event_Horizon_Telescope_Collaboration_%28testing-general-relativity-with-the-event-horizon%29.jpg/330px-Event_Horizon_Telescope_Collaboration_%28testing-general-relativity-with-the-event-horizon%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Space",
+      "region": "Global",
+      "location": {
+        "name": "Mauna Kea, USA",
+        "lat": 19.82,
+        "lon": -155.47
+      },
+      "score": 98,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2018-oceancleanup",
+      "year": 2018,
+      "date": "2018-09-08T00:00:00.000Z",
+      "title": "The Ocean Cleanup deploys its first full-scale Pacific plastic recovery system",
+      "summary": "The Ocean Cleanup is a Dutch nonprofit organization based in the Netherlands that develops technologies intended to reduce plastic pollution in oceans and rivers. Founded in 2013 by Boyan Slat, the group focuses on two main approaches: large offshore collection systems designed f",
+      "url": "https://en.wikipedia.org/wiki/The_Ocean_Cleanup",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/The_Ocean_Cleanup_logo.svg/330px-The_Ocean_Cleanup_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Climate",
+      "region": "Europe",
+      "location": {
+        "name": "Rotterdam, Netherlands",
+        "lat": 51.92,
+        "lon": 4.48
+      },
+      "score": 93,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2017-india-solar",
+      "year": 2017,
+      "date": "2017-07-01T00:00:00.000Z",
+      "title": "India surges ahead in utility-scale solar capacity across Rajasthan and beyond",
+      "summary": "Solar power is an important source of electricity in India. Since the mid-2010s, India has increased its solar power significantly with the help of various government initiatives. By November 2026, India's solar power installed capacity reached 180.54 GWAC. The nation is one of t",
+      "url": "https://en.wikipedia.org/wiki/Solar_power_in_India",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Pavagada_Solar_Park_2020.jpg/330px-Pavagada_Solar_Park_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Climate",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "Rajasthan, India",
+        "lat": 27.02,
+        "lon": 74.22
+      },
+      "score": 92,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2016-kigali",
+      "year": 2016,
+      "date": "2016-10-15T00:00:00.000Z",
+      "title": "Nations sign the Kigali Amendment to phase down climate-warming HFCs",
+      "summary": "The Kigali Amendment to the Montreal Protocol is an international agreement to gradually reduce the consumption and production of hydrofluorocarbons (HFCs). It is a legally binding agreement designed to create rights and obligations in international law.",
+      "url": "https://en.wikipedia.org/wiki/Kigali_Amendment",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Kigali_Amendment_to_the_Montreal_Protocol_ratification_map.svg/330px-Kigali_Amendment_to_the_Montreal_Protocol_ratification_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Climate",
+      "region": "Africa",
+      "location": {
+        "name": "Kigali, Rwanda",
+        "lat": -1.94,
+        "lon": 30.06
+      },
+      "score": 94,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2016-panda",
+      "year": 2016,
+      "date": "2016-09-04T00:00:00.000Z",
+      "title": "Giant panda conservation status upgraded from Endangered to Vulnerable",
+      "summary": "The giant panda, also known as the panda bear or simply panda, is a bear species endemic to China. It is characterised by its white coat with black patches around the eyes, ears, legs and shoulders. Its body is rotund; adult individuals weigh 100 to 115 kg and are typically 1.2 t",
+      "url": "https://en.wikipedia.org/wiki/Giant_panda",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Grosser_Panda.JPG/330px-Grosser_Panda.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Wildlife",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "Chengdu, China",
+        "lat": 30.57,
+        "lon": 104.07
+      },
+      "score": 95,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2016-ligo",
+      "year": 2016,
+      "date": "2016-02-11T00:00:00.000Z",
+      "title": "LIGO announces the first direct observation of gravitational waves",
+      "summary": "The first direct observation of gravitational waves was made on 14 September 2015 and was announced by the LIGO and Virgo collaborations on 11 February 2016. Previously, gravitational waves had been inferred only indirectly, via their effect on the timing of pulsars in binary sta",
+      "url": "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/LIGO_measurement_of_gravitational_waves.svg/330px-LIGO_measurement_of_gravitational_waves.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Science",
+      "region": "Americas",
+      "location": {
+        "name": "Livingston, USA",
+        "lat": 30.56,
+        "lon": -90.77
+      },
+      "score": 98,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2015-paris",
+      "year": 2015,
+      "date": "2015-12-12T00:00:00.000Z",
+      "title": "196 parties adopt the historic Paris Agreement on climate action",
+      "summary": "The Paris Agreement is an international treaty on climate change that was signed in 2016. The treaty covers climate change mitigation, adaptation, and finance. The Paris Agreement was negotiated by 196 parties at the 2015 United Nations Climate Change Conference in the suburbs of",
+      "url": "https://en.wikipedia.org/wiki/Paris_Agreement",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/ParisAgreement.svg/330px-ParisAgreement.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Climate",
+      "region": "Europe",
+      "location": {
+        "name": "Paris, France",
+        "lat": 48.86,
+        "lon": 2.35
+      },
+      "score": 97,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2014-philae",
+      "year": 2014,
+      "date": "2014-11-12T00:00:00.000Z",
+      "title": "ESA’s Philae lander achieves humanity’s first soft touchdown on a comet",
+      "summary": "Philae is a robotic European Space Agency lander that accompanied the Rosetta spacecraft until it separated to land on comet 67P/Churyumov–Gerasimenko, ten years and eight months after departing Earth. On 12 November 2014, Philae touched down on the comet, but it bounced when its",
+      "url": "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Philae_lander_%28transparent_bg%29.png/330px-Philae_lander_%28transparent_bg%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Space",
+      "region": "Europe",
+      "location": {
+        "name": "Darmstadt, Germany",
+        "lat": 49.87,
+        "lon": 8.65
+      },
+      "score": 95,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2013-hbp",
+      "year": 2013,
+      "date": "2013-01-28T00:00:00.000Z",
+      "title": "European consortium launches the Human Brain Project for open neuroscience",
+      "summary": "The Human Brain Project (HBP) was a EU scientific research project that ran for ten years from 2013 to 2023, with a total budget of €1 billion. Using high-performance exascale supercomputers it built infrastructure that allowed researchers to advance knowledge in the fields of ne",
+      "url": "https://en.wikipedia.org/wiki/Human_Brain_Project",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Skull_and_brain_normal_human.svg/330px-Skull_and_brain_normal_human.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Science",
+      "region": "Europe",
+      "location": {
+        "name": "Geneva, Switzerland",
+        "lat": 46.2,
+        "lon": 6.14
+      },
+      "score": 90,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2012-curiosity",
+      "year": 2012,
+      "date": "2012-08-06T00:00:00.000Z",
+      "title": "NASA’s Curiosity rover lands safely in Gale Crater on Mars",
+      "summary": "Curiosity is a Mars rover that is exploring Gale crater and Mount Sharp on Mars as part of NASA's Mars Science Laboratory (MSL) mission. Launched in 2011 and landed the following year, the car-sized rover continues to operate more than a decade after its original two-year mission",
+      "url": "https://en.wikipedia.org/wiki/Curiosity_(rover)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg/330px-Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Space",
+      "region": "Americas",
+      "location": {
+        "name": "Pasadena, USA",
+        "lat": 34.15,
+        "lon": -118.14
+      },
+      "score": 96,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2011-greatgreenwall",
+      "year": 2011,
+      "date": "2011-05-06T00:00:00.000Z",
+      "title": "Africa’s Great Green Wall initiative expands restoration across the Sahel belt",
+      "summary": "The Great Green Wall or Great Green Wall for the Sahara and the Sahel is a project adopted by the African Union in 2007, initially conceived as a way to combat desertification in the Sahel region and hold back expansion of the Sahara Desert, by planting a wall of trees stretching",
+      "url": "https://en.wikipedia.org/wiki/Great_Green_Wall_(Africa)",
+      "image": "https://upload.wikimedia.org/wikipedia/en/2/22/Great_Green_Wall_Initiative_Logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "source": "Wikipedia Archive",
+      "category": "Climate",
+      "region": "Africa",
+      "location": {
+        "name": "Dakar, Senegal",
+        "lat": 14.71,
+        "lon": -17.46
+      },
+      "score": 95,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2010-rinderpest",
+      "year": 2010,
+      "date": "2010-10-14T00:00:00.000Z",
+      "title": "Global eradication of rinderpest — only the second disease ever wiped out",
+      "summary": "Rinderpest was an infectious viral disease of cattle, domestic water buffalo, and many other species of even-toed ungulates, including gaurs, buffalo, bison, antelope, deer, giraffes, wildebeests, and warthogs. The disease was characterized by fever, oral erosions, diarrhea, lymp",
+      "url": "https://en.wikipedia.org/wiki/Rinderpest",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Rinderpest_Virus.JPG/330px-Rinderpest_Virus.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Health",
+      "region": "Africa",
+      "location": {
+        "name": "Nairobi, Kenya",
+        "lat": -1.29,
+        "lon": 36.82
+      },
+      "score": 99,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2009-olpc",
+      "year": 2009,
+      "date": "2009-09-21T00:00:00.000Z",
+      "title": "One Laptop per Child expands low-cost educational computing across developing nations",
+      "summary": "One Laptop per Child (OLPC) was a non-profit initiative that operated from 2005 to 2014 with the goal of transforming education for children around the world by creating and distributing educational devices for the developing world, and by creating software and content for those ",
+      "url": "https://en.wikipedia.org/wiki/One_Laptop_per_Child",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/OLPC_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "source": "Wikipedia Archive",
+      "category": "Tech",
+      "region": "Americas",
+      "location": {
+        "name": "Boston, USA",
+        "lat": 42.36,
+        "lon": -71.06
+      },
+      "score": 88,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2008-seedvault",
+      "year": 2008,
+      "date": "2008-02-26T00:00:00.000Z",
+      "title": "Svalbard Global Seed Vault opens to safeguard Earth’s crop biodiversity",
+      "summary": "The Svalbard Global Seed Vault is a secure backup facility for the Earth's crop diversity on the Norwegian island of Spitsbergen in the remote Arctic Svalbard archipelago. The Seed Vault provides long-term storage for duplicates of seeds from around the world, conserved in gene b",
+      "url": "https://en.wikipedia.org/wiki/Svalbard_Global_Seed_Vault",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Logo_Svalbard_Global_Seed_Vault.png/330px-Logo_Svalbard_Global_Seed_Vault.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Climate",
+      "region": "Europe",
+      "location": {
+        "name": "Svalbard, Norway",
+        "lat": 78.24,
+        "lon": 15.49
+      },
+      "score": 97,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2007-eagle",
+      "year": 2007,
+      "date": "2007-06-28T00:00:00.000Z",
+      "title": "Bald eagle removed from the U.S. Endangered Species list after decades of recovery",
+      "summary": "The bald eagle is a bird of prey found in North America. A sea eagle, it has two known subspecies and forms a species pair with the white-tailed eagle, which occupies the same niche as the bald eagle in the Palearctic. Its range includes most of Canada and Alaska, all of the cont",
+      "url": "https://en.wikipedia.org/wiki/Bald_eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg/330px-Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Wildlife",
+      "region": "Americas",
+      "location": {
+        "name": "United States",
+        "lat": 39.83,
+        "lon": -98.58
+      },
+      "score": 94,
+      "isArchive": true,
+      "isNew": false
+    },
+    {
+      "id": "a-2006-crpd",
+      "year": 2006,
+      "date": "2006-12-13T00:00:00.000Z",
+      "title": "UN adopts the Convention on the Rights of Persons with Disabilities",
+      "summary": "The Convention on the Rights of Persons with Disabilities (CRPD) is an international human rights treaty of the United Nations intended to protect the rights and dignity of persons with disabilities. Parties to the convention are required to promote, protect, and ensure the full ",
+      "url": "https://en.wikipedia.org/wiki/Convention_on_the_Rights_of_Persons_with_Disabilities",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/CRPD_members.svg/330px-CRPD_members.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "source": "Wikipedia Archive",
+      "category": "Community",
+      "region": "Global",
+      "location": {
+        "name": "New York, USA",
+        "lat": 40.75,
+        "lon": -73.97
+      },
+      "score": 96,
+      "isArchive": true,
+      "isNew": false
+    }
+  ]
+}

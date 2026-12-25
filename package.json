@@ -1,0 +1,23 @@
+{
+  "name": "sunline-1627",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A 3D scrollytelling feed of good news. Scroll the light.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check app.js && node --check scene.js && node --check political-globe.js && node --check prism.js && node --check scripts/fetch-stories.mjs",
+    "lint": "node --check server.js && node --check app.js && node --check scene.js && node --check political-globe.js && node --check prism.js && node --check scripts/fetch-stories.mjs",
+    "fetch-stories": "node scripts/fetch-stories.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "gsap": "^3.15.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}
