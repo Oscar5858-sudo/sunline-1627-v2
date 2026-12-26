@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-26T00:23:40.656Z",
+  "updated": "2026-12-26T06:25:25.034Z",
   "bounty": "https://poidh.xyz/base/bounty/1627",
   "stats": {
     "fetched": 265,
     "verified": 48,
-    "rejected": 51,
-    "newCount": 11,
-    "locatedCount": 33,
+    "rejected": 50,
+    "newCount": 2,
+    "locatedCount": 34,
     "imageCount": 48,
     "sourcesActive": [
       "Good News Network",
@@ -19,20 +19,20 @@
       "ESA Space"
     ],
     "regionCounts": {
-      "Americas": 23,
+      "Americas": 24,
       "Europe": 5,
       "Africa": 1,
       "Asia-Pacific": 2,
-      "Global": 17
+      "Global": 16
     },
     "categoryCounts": {
-      "Space": 10,
-      "Science": 5,
-      "Community": 9,
+      "Science": 4,
+      "Space": 11,
+      "Community": 8,
       "Health": 8,
-      "Culture": 7,
       "Wildlife": 3,
-      "Climate": 5,
+      "Culture": 7,
+      "Climate": 6,
       "Tech": 1
     }
   },
@@ -120,25 +120,6 @@
   ],
   "stories": [
     {
-      "id": "s-8d0a3884",
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "source": "NASA",
-      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brie",
-      "date": "2026-12-25T05:05:00.000Z",
-      "category": "Space",
-      "region": "Americas",
-      "location": {
-        "name": "Washington, USA (NASA)",
-        "lat": 38.88,
-        "lon": -77.02
-      },
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
-      "firstSeenAt": "2026-12-25T18:25:55.669Z",
-      "isNew": true,
-      "score": 90
-    },
-    {
       "id": "s-f3fbf924",
       "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
       "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
@@ -158,6 +139,25 @@
       "score": 86
     },
     {
+      "id": "s-0d6532f1",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "source": "NASA",
+      "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brie",
+      "date": "2026-12-26T05:05:00.000Z",
+      "category": "Space",
+      "region": "Europe",
+      "location": {
+        "name": "Washington, USA (NASA)",
+        "lat": 38.88,
+        "lon": -77.02
+      },
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
+      "firstSeenAt": "2026-12-26T06:25:25.034Z",
+      "isNew": true,
+      "score": 90
+    },
+    {
       "id": "s-0434f347",
       "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
       "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
@@ -169,7 +169,41 @@
       "location": null,
       "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/screengrab-Lease-End-via-YouTube.jpg",
       "firstSeenAt": "2026-12-26T00:23:40.656Z",
-      "isNew": true,
+      "isNew": false,
+      "score": 88
+    },
+    {
+      "id": "s-8d0a3884",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "source": "NASA",
+      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brie",
+      "date": "2026-12-25T05:05:00.000Z",
+      "category": "Space",
+      "region": "Americas",
+      "location": {
+        "name": "Washington, USA (NASA)",
+        "lat": 38.88,
+        "lon": -77.02
+      },
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
+      "firstSeenAt": "2026-12-25T18:25:55.669Z",
+      "isNew": false,
+      "score": 90
+    },
+    {
+      "id": "s-bba4d7c9",
+      "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+      "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+      "source": "Good News Network",
+      "summary": "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside. They brought out a 2-year-old, a 4-year-old and the children's grandmother, then gave the shivering kids their own sweatshirts. Kevin Dennis, George Ridener and Michael Talley are se",
+      "date": "2026-12-24T15:00:26.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-27.jpg",
+      "firstSeenAt": "2026-12-24T15:00:26.000Z",
+      "isNew": false,
       "score": 88
     },
     {
@@ -188,23 +222,19 @@
       "score": 89
     },
     {
-      "id": "s-5e39f0c1",
-      "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
-      "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
-      "source": "Good News Network",
-      "summary": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each. After a 509-day NICU stay for Cooper, the Katy, Texas, brothers are spending their first Christmas together under one roof with their family. The boys arrived on Dec. 27, 2024, at 23 weeks a",
-      "date": "2026-12-24T13:00:09.000Z",
-      "category": "Health",
-      "region": "Americas",
-      "location": {
-        "name": "Houston, USA",
-        "lat": 29.76,
-        "lon": -95.37
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Brown-family-at-home-courtesy-of-Jason-Brown.jpg",
-      "firstSeenAt": "2026-12-24T13:00:09.000Z",
+      "id": "s-14ec0f00",
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+      "source": "ScienceDaily",
+      "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+      "date": "2026-12-24T10:24:55.000Z",
+      "category": "Wildlife",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/guinea-baboons.webp",
+      "firstSeenAt": "2026-12-24T10:24:55.000Z",
       "isNew": false,
-      "score": 88
+      "score": 86
     },
     {
       "id": "s-00ed16d2",
@@ -222,19 +252,19 @@
       "score": 85
     },
     {
-      "id": "s-14ec0f00",
-      "title": "Scientists discover a surprisingly human trait in baboons",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-      "source": "ScienceDaily",
-      "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
-      "date": "2026-12-24T10:24:55.000Z",
-      "category": "Wildlife",
+      "id": "s-a9441ef9",
+      "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+      "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+      "source": "Good News Network",
+      "summary": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work. One might not imagine the country with the highest-average elevation on Earth to be at much of a risk for malaria, but it was on",
+      "date": "2026-12-25T16:30:16.000Z",
+      "category": "Health",
       "region": "Global",
       "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/guinea-baboons.webp",
-      "firstSeenAt": "2026-12-24T10:24:55.000Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Unsplash-collage-.jpg",
+      "firstSeenAt": "2026-12-25T16:56:24.335Z",
       "isNew": false,
-      "score": 86
+      "score": 88
     },
     {
       "id": "s-c66e9ff8",
@@ -271,7 +301,7 @@
       },
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
       "firstSeenAt": "2026-12-25T18:25:55.669Z",
-      "isNew": true,
+      "isNew": false,
       "score": 87
     },
     {
@@ -294,55 +324,6 @@
       "score": 85
     },
     {
-      "id": "s-a9441ef9",
-      "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
-      "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
-      "source": "Good News Network",
-      "summary": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work. One might not imagine the country with the highest-average elevation on Earth to be at much of a risk for malaria, but it was on",
-      "date": "2026-12-25T16:30:16.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Unsplash-collage-.jpg",
-      "firstSeenAt": "2026-12-25T16:56:24.335Z",
-      "isNew": false,
-      "score": 88
-    },
-    {
-      "id": "s-a387f6e4",
-      "title": "Thailand's bigger rooftop solar subsidy could make small systems free",
-      "url": "https://www.optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Thailand will now pay up to 75,000 baht (about $2,170) toward a household's rooftop solar panels, a 50 percent jump from the original grant, and it has opened the rooftop solar subsidy to systems as small as 3 kilowatts. For many families, tha",
-      "date": "2026-12-24T00:00:05.000Z",
-      "category": "Climate",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "Thailand",
-        "lat": 15.87,
-        "lon": 100.99
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/solar-panels-on-the-roof-Depositphotos_61882185_S.jpg",
-      "firstSeenAt": "2026-12-25T14:37:00.517Z",
-      "isNew": false,
-      "score": 89
-    },
-    {
-      "id": "s-bba4d7c9",
-      "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
-      "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
-      "source": "Good News Network",
-      "summary": "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside. They brought out a 2-year-old, a 4-year-old and the children's grandmother, then gave the shivering kids their own sweatshirts. Kevin Dennis, George Ridener and Michael Talley are se",
-      "date": "2026-12-24T15:00:26.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-27.jpg",
-      "firstSeenAt": "2026-12-24T15:00:26.000Z",
-      "isNew": false,
-      "score": 88
-    },
-    {
       "id": "s-44a238c0",
       "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
@@ -358,46 +339,8 @@
       },
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&h=1282&fit=clip",
       "firstSeenAt": "2026-12-25T18:25:55.669Z",
-      "isNew": true,
-      "score": 93
-    },
-    {
-      "id": "s-0092c554",
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-      "source": "NASA",
-      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity ",
-      "date": "2026-12-23T22:42:08.000Z",
-      "category": "Space",
-      "region": "Americas",
-      "location": {
-        "name": "Washington, USA (NASA)",
-        "lat": 38.88,
-        "lon": -77.02
-      },
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
-      "firstSeenAt": "2026-12-25T18:25:55.669Z",
-      "isNew": true,
-      "score": 84
-    },
-    {
-      "id": "s-c1b642f0",
-      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "source": "NASA",
-      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, M",
-      "date": "2026-12-23T17:00:09.000Z",
-      "category": "Space",
-      "region": "Americas",
-      "location": {
-        "name": "Pasadena, USA",
-        "lat": 34.15,
-        "lon": -118.14
-      },
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
-      "firstSeenAt": "2026-12-25T18:25:55.669Z",
-      "isNew": true,
-      "score": 84
+      "isNew": false,
+      "score": 90
     },
     {
       "id": "s-6fce98a4",
@@ -419,31 +362,12 @@
       "score": 87
     },
     {
-      "id": "s-089d5752",
-      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
-      "source": "ScienceDaily",
-      "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
-      "date": "2026-12-24T05:33:48.000Z",
-      "category": "Health",
-      "region": "Americas",
-      "location": {
-        "name": "California, USA",
-        "lat": 36.78,
-        "lon": -119.42
-      },
-      "image": "https://www.sciencedaily.com/images/1920/anatomy-vagus-nerve-digestive-system.webp",
-      "firstSeenAt": "2026-12-24T05:33:48.000Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-7980afe3",
-      "title": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "id": "s-0092c554",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
       "source": "NASA",
-      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24",
-      "date": "2026-12-23T16:02:41.000Z",
+      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity ",
+      "date": "2026-12-23T22:42:08.000Z",
       "category": "Space",
       "region": "Americas",
       "location": {
@@ -451,10 +375,10 @@
         "lat": 38.88,
         "lon": -77.02
       },
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
       "firstSeenAt": "2026-12-25T18:25:55.669Z",
-      "isNew": true,
-      "score": 90
+      "isNew": false,
+      "score": 84
     },
     {
       "id": "s-b3cdc9b9",
@@ -472,6 +396,63 @@
       "score": 88
     },
     {
+      "id": "s-c1b642f0",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "source": "NASA",
+      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, M",
+      "date": "2026-12-23T17:00:09.000Z",
+      "category": "Space",
+      "region": "Americas",
+      "location": {
+        "name": "Pasadena, USA",
+        "lat": 34.15,
+        "lon": -118.14
+      },
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
+      "firstSeenAt": "2026-12-25T18:25:55.669Z",
+      "isNew": false,
+      "score": 84
+    },
+    {
+      "id": "s-089d5752",
+      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+      "source": "ScienceDaily",
+      "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+      "date": "2026-12-24T05:33:48.000Z",
+      "category": "Health",
+      "region": "Americas",
+      "location": {
+        "name": "California, USA",
+        "lat": 36.78,
+        "lon": -119.42
+      },
+      "image": "https://www.sciencedaily.com/images/1920/anatomy-vagus-nerve-digestive-system.webp",
+      "firstSeenAt": "2026-12-24T05:33:48.000Z",
+      "isNew": false,
+      "score": 83
+    },
+    {
+      "id": "s-5e39f0c1",
+      "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+      "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+      "source": "Good News Network",
+      "summary": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each. After a 509-day NICU stay for Cooper, the Katy, Texas, brothers are spending their first Christmas together under one roof with their family. The boys arrived on Dec. 27, 2024, at 23 weeks a",
+      "date": "2026-12-24T13:00:09.000Z",
+      "category": "Health",
+      "region": "Americas",
+      "location": {
+        "name": "Houston, USA",
+        "lat": 29.76,
+        "lon": -95.37
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Brown-family-at-home-courtesy-of-Jason-Brown.jpg",
+      "firstSeenAt": "2026-12-24T13:00:09.000Z",
+      "isNew": false,
+      "score": 88
+    },
+    {
       "id": "s-90e114f9",
       "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
       "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
@@ -485,6 +466,44 @@
       "firstSeenAt": "2026-12-25T14:20:02.907Z",
       "isNew": false,
       "score": 86
+    },
+    {
+      "id": "s-43398ad9",
+      "title": "Man Spent 7 Years Picking up Plastic on Portugal's Coastline–1.6 Tons and a Million Cigarettes",
+      "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+      "source": "Good News Network",
+      "summary": "A nomad's 7-year journey around Portugal's coastline and islands has come to an end with news that he collected an estimated 1.6 tons of plastic waste and 1.1 million cigarette butts along the way. Known as the Trash Traveller and originally from Germany, Andreas Noe began the pr",
+      "date": "2026-12-23T19:30:49.000Z",
+      "category": "Climate",
+      "region": "Europe",
+      "location": {
+        "name": "Portugal",
+        "lat": 39.4,
+        "lon": -8.22
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-The-Trash-Traveller.jpg",
+      "firstSeenAt": "2026-12-23T19:30:49.000Z",
+      "isNew": false,
+      "score": 82
+    },
+    {
+      "id": "s-7980afe3",
+      "title": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "source": "NASA",
+      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24",
+      "date": "2026-12-23T16:02:41.000Z",
+      "category": "Space",
+      "region": "Americas",
+      "location": {
+        "name": "Washington, USA (NASA)",
+        "lat": 38.88,
+        "lon": -77.02
+      },
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
+      "firstSeenAt": "2026-12-25T18:25:55.669Z",
+      "isNew": false,
+      "score": 90
     },
     {
       "id": "s-fbbe641c",
@@ -517,27 +536,8 @@
       },
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/snr_g1562_57_original.png?w=2048&h=1737&fit=clip",
       "firstSeenAt": "2026-12-25T18:25:55.669Z",
-      "isNew": true,
-      "score": 84
-    },
-    {
-      "id": "s-43398ad9",
-      "title": "Man Spent 7 Years Picking up Plastic on Portugal's Coastline–1.6 Tons and a Million Cigarettes",
-      "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
-      "source": "Good News Network",
-      "summary": "A nomad's 7-year journey around Portugal's coastline and islands has come to an end with news that he collected an estimated 1.6 tons of plastic waste and 1.1 million cigarette butts along the way. Known as the Trash Traveller and originally from Germany, Andreas Noe began the pr",
-      "date": "2026-12-23T19:30:49.000Z",
-      "category": "Climate",
-      "region": "Europe",
-      "location": {
-        "name": "Portugal",
-        "lat": 39.4,
-        "lon": -8.22
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-The-Trash-Traveller.jpg",
-      "firstSeenAt": "2026-12-23T19:30:49.000Z",
       "isNew": false,
-      "score": 82
+      "score": 84
     },
     {
       "id": "s-a91ec1c6",
@@ -553,63 +553,6 @@
       "firstSeenAt": "2026-12-23T16:00:04.000Z",
       "isNew": false,
       "score": 82
-    },
-    {
-      "id": "s-e0089e81",
-      "title": "Old mice regained youthful bone-building cells after three months of this treatment",
-      "url": "https://www.optimistdaily.com/2026/12/old-mice-regained-youthful-bone-building-cells-after-three-months-of-this-treatment/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM After three months of injections, older male mice treated with an experimental compound for aging bones had more than 50 percent more spongy bone in their thigh bones than untreated mice, according to a new study in Bone Research from the Univ",
-      "date": "2026-12-23T00:00:49.000Z",
-      "category": "Health",
-      "region": "Americas",
-      "location": {
-        "name": "California, USA",
-        "lat": 36.78,
-        "lon": -119.42
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/spongy-bone-tissue-affected-by-Depositphotos_159076142_S.jpg",
-      "firstSeenAt": "2026-12-25T14:37:00.517Z",
-      "isNew": false,
-      "score": 83
-    },
-    {
-      "id": "s-43e6d1b0",
-      "title": "102-Year-Old 'Mimmie' Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
-      "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
-      "source": "Good News Network",
-      "summary": "Every December, a package from Naples, Florida, arrives for each of Toni Tuttle's nine great-grandchildren. Inside is a Christmas ornament she stitched by hand, one of about 129 the 102-year-old has made for them over 22 years. Her family calls her Mimmie. The great-grandkids, no",
-      "date": "2026-12-23T14:00:12.000Z",
-      "category": "Culture",
-      "region": "Americas",
-      "location": {
-        "name": "Florida, USA",
-        "lat": 28.57,
-        "lon": -80.65
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/christmas-bell-featured-16x9-1.jpg",
-      "firstSeenAt": "2026-12-23T14:00:12.000Z",
-      "isNew": false,
-      "score": 82
-    },
-    {
-      "id": "s-356e0a8b",
-      "title": "Infinite scroll on trial: why TikTok and Meta are being forced to redesign",
-      "url": "https://www.optimistdaily.com/2026/12/infinite-scroll-on-trial-why-tiktok-and-meta-are-being-forced-to-redesign/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For years, the argument about social media and young people usually centered on content: what kids see, who they talk to, what gets taken down. This month, the focus shifted in an important way. On two continents, the companies were made to an",
-      "date": "2026-12-23T00:00:20.000Z",
-      "category": "Community",
-      "region": "Europe",
-      "location": {
-        "name": "Europe",
-        "lat": 49,
-        "lon": 14
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/teenage-girl-using-smartphone-while-Depositphotos_667668812_S.jpg",
-      "firstSeenAt": "2026-12-25T14:37:00.517Z",
-      "isNew": false,
-      "score": 83
     },
     {
       "id": "s-35d8f55e",
@@ -631,6 +574,44 @@
       "score": 85
     },
     {
+      "id": "s-a387f6e4",
+      "title": "Thailand's bigger rooftop solar subsidy could make small systems free",
+      "url": "https://www.optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Thailand will now pay up to 75,000 baht (about $2,170) toward a household's rooftop solar panels, a 50 percent jump from the original grant, and it has opened the rooftop solar subsidy to systems as small as 3 kilowatts. For many families, tha",
+      "date": "2026-12-24T00:00:05.000Z",
+      "category": "Climate",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "Thailand",
+        "lat": 15.87,
+        "lon": 100.99
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/solar-panels-on-the-roof-Depositphotos_61882185_S.jpg",
+      "firstSeenAt": "2026-12-25T14:37:00.517Z",
+      "isNew": false,
+      "score": 89
+    },
+    {
+      "id": "s-356e0a8b",
+      "title": "Infinite scroll on trial: why TikTok and Meta are being forced to redesign",
+      "url": "https://www.optimistdaily.com/2026/12/infinite-scroll-on-trial-why-tiktok-and-meta-are-being-forced-to-redesign/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For years, the argument about social media and young people usually centered on content: what kids see, who they talk to, what gets taken down. This month, the focus shifted in an important way. On two continents, the companies were made to an",
+      "date": "2026-12-23T00:00:20.000Z",
+      "category": "Community",
+      "region": "Europe",
+      "location": {
+        "name": "Europe",
+        "lat": 49,
+        "lon": 14
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/teenage-girl-using-smartphone-while-Depositphotos_667668812_S.jpg",
+      "firstSeenAt": "2026-12-25T14:37:00.517Z",
+      "isNew": false,
+      "score": 83
+    },
+    {
       "id": "s-b4cd195f",
       "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
       "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
@@ -646,42 +627,8 @@
       },
       "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
       "firstSeenAt": "2026-12-25T18:25:55.669Z",
-      "isNew": true,
+      "isNew": false,
       "score": 84
-    },
-    {
-      "id": "s-a4c92161",
-      "title": "A Harvard psychiatrist and Zen priest on why you might not need resolutions this year",
-      "url": "https://www.optimistdaily.com/2026/12/a-harvard-psychiatrist-and-zen-priest-on-why-you-might-not-need-resolutions-this-year/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Every January, it feels like every industry is geared toward pointing out what's wrong with us. Lose the weight, clear the clutter, chase the promotion. New Year's resolutions arrive wrapped in the language of improvement, and the unspoken mes",
-      "date": "2026-12-23T00:00:04.000Z",
-      "category": "Community",
-      "region": "Americas",
-      "location": {
-        "name": "Boston, USA",
-        "lat": 42.36,
-        "lon": -71.06
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/cropped-image-woman-cozy-grey-Depositphotos_769424744_S.jpg",
-      "firstSeenAt": "2026-12-25T14:37:00.517Z",
-      "isNew": false,
-      "score": 83
-    },
-    {
-      "id": "s-3fa614a4",
-      "title": "Good News in History, December 23",
-      "url": "https://www.goodnewsnetwork.org/events061223/",
-      "source": "Good News Network",
-      "summary": "40 years ago today, The Voyager landed after 9 days, becoming the first airplane to fly non-stop around the world without refueling—setting a world record that remains unchallenged today. It was envisioned and sketched on the back of a napkin by brothers Dick and Burt Rutan, of t",
-      "date": "2026-12-23T08:00:00.000Z",
-      "category": "Culture",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2016/12/Voyager-Rutan-Aircraft.jpg",
-      "firstSeenAt": "2026-12-23T08:00:00.000Z",
-      "isNew": false,
-      "score": 88
     },
     {
       "id": "s-9e951197",
@@ -722,25 +669,6 @@
       "score": 83
     },
     {
-      "id": "s-2e89f005",
-      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-      "source": "ScienceDaily",
-      "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-      "date": "2026-12-22T15:37:12.000Z",
-      "category": "Health",
-      "region": "Americas",
-      "location": {
-        "name": "California, USA",
-        "lat": 36.78,
-        "lon": -119.42
-      },
-      "image": "https://www.sciencedaily.com/images/1920/woman-anti-aging-beauty-treatment-face-close-up.webp",
-      "firstSeenAt": "2026-12-22T15:37:12.000Z",
-      "isNew": false,
-      "score": 83
-    },
-    {
       "id": "s-45472c85",
       "title": "Ancient Forests Swallowed by the Ocean Have Become 'Peat Reefs' Teeming with Marine Life",
       "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
@@ -760,6 +688,40 @@
       "score": 85
     },
     {
+      "id": "s-43e6d1b0",
+      "title": "102-Year-Old 'Mimmie' Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
+      "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
+      "source": "Good News Network",
+      "summary": "Every December, a package from Naples, Florida, arrives for each of Toni Tuttle's nine great-grandchildren. Inside is a Christmas ornament she stitched by hand, one of about 129 the 102-year-old has made for them over 22 years. Her family calls her Mimmie. The great-grandkids, no",
+      "date": "2026-12-23T14:00:12.000Z",
+      "category": "Culture",
+      "region": "Americas",
+      "location": {
+        "name": "Florida, USA",
+        "lat": 28.57,
+        "lon": -80.65
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/christmas-bell-featured-16x9-1.jpg",
+      "firstSeenAt": "2026-12-23T14:00:12.000Z",
+      "isNew": false,
+      "score": 82
+    },
+    {
+      "id": "s-3fa614a4",
+      "title": "Good News in History, December 23",
+      "url": "https://www.goodnewsnetwork.org/events061223/",
+      "source": "Good News Network",
+      "summary": "40 years ago today, The Voyager landed after 9 days, becoming the first airplane to fly non-stop around the world without refueling—setting a world record that remains unchallenged today. It was envisioned and sketched on the back of a napkin by brothers Dick and Burt Rutan, of t",
+      "date": "2026-12-23T08:00:00.000Z",
+      "category": "Culture",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2016/12/Voyager-Rutan-Aircraft.jpg",
+      "firstSeenAt": "2026-12-23T08:00:00.000Z",
+      "isNew": false,
+      "score": 88
+    },
+    {
       "id": "s-e460b554",
       "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
       "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
@@ -777,6 +739,44 @@
       "firstSeenAt": "2026-12-22T16:30:48.000Z",
       "isNew": false,
       "score": 82
+    },
+    {
+      "id": "s-2e89f005",
+      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+      "source": "ScienceDaily",
+      "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+      "date": "2026-12-22T15:37:12.000Z",
+      "category": "Health",
+      "region": "Americas",
+      "location": {
+        "name": "California, USA",
+        "lat": 36.78,
+        "lon": -119.42
+      },
+      "image": "https://www.sciencedaily.com/images/1920/woman-anti-aging-beauty-treatment-face-close-up.webp",
+      "firstSeenAt": "2026-12-22T15:37:12.000Z",
+      "isNew": false,
+      "score": 83
+    },
+    {
+      "id": "s-e0089e81",
+      "title": "Old mice regained youthful bone-building cells after three months of this treatment",
+      "url": "https://www.optimistdaily.com/2026/12/old-mice-regained-youthful-bone-building-cells-after-three-months-of-this-treatment/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM After three months of injections, older male mice treated with an experimental compound for aging bones had more than 50 percent more spongy bone in their thigh bones than untreated mice, according to a new study in Bone Research from the Univ",
+      "date": "2026-12-23T00:00:49.000Z",
+      "category": "Health",
+      "region": "Americas",
+      "location": {
+        "name": "California, USA",
+        "lat": 36.78,
+        "lon": -119.42
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/spongy-bone-tissue-affected-by-Depositphotos_159076142_S.jpg",
+      "firstSeenAt": "2026-12-25T14:37:00.517Z",
+      "isNew": false,
+      "score": 83
     },
     {
       "id": "s-dc578319",
@@ -817,40 +817,6 @@
       "score": 83
     },
     {
-      "id": "s-f4739441",
-      "title": "Good News in History, December 22",
-      "url": "https://www.goodnewsnetwork.org/events061222/",
-      "source": "Good News Network",
-      "summary": "166 years ago today, Giacomo Puccini was born. Considered as the greatest composer of Italian opera in history alongside or perhaps just behind Verdi, his work includes many of the most-performed spectacles in Italian opera, including La Boheme, Tosca, Turandot, and Madame Butter",
-      "date": "2026-12-22T08:00:00.000Z",
-      "category": "Culture",
-      "region": "Europe",
-      "location": {
-        "name": "Italy",
-        "lat": 42.83,
-        "lon": 12.83
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/12/Giacomo-Puccini.jpg",
-      "firstSeenAt": "2026-12-22T08:00:00.000Z",
-      "isNew": false,
-      "score": 82
-    },
-    {
-      "id": "s-f0e99a67",
-      "title": "This food packaging breaks down like an orange peel, and it's made from seaweed",
-      "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March. Alaagi, the Halifax company behind it, has 13 letters of intent from Canadian retailers and food companies worth 26 m",
-      "date": "2026-12-22T00:00:31.000Z",
-      "category": "Climate",
-      "region": "Americas",
-      "location": null,
-      "image": "https://www.optimistdaily.com/wp-content/uploads/underwater-california-kelp-forest-Depositphotos_60152311_S.jpg",
-      "firstSeenAt": "2026-12-25T14:37:00.517Z",
-      "isNew": false,
-      "score": 83
-    },
-    {
       "id": "s-e3ee12d5",
       "title": "New York Becomes Second US City to Ban Surveillance Pricing",
       "url": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
@@ -870,6 +836,25 @@
       "score": 82
     },
     {
+      "id": "s-f4739441",
+      "title": "Good News in History, December 22",
+      "url": "https://www.goodnewsnetwork.org/events061222/",
+      "source": "Good News Network",
+      "summary": "166 years ago today, Giacomo Puccini was born. Considered as the greatest composer of Italian opera in history alongside or perhaps just behind Verdi, his work includes many of the most-performed spectacles in Italian opera, including La Boheme, Tosca, Turandot, and Madame Butter",
+      "date": "2026-12-22T08:00:00.000Z",
+      "category": "Culture",
+      "region": "Europe",
+      "location": {
+        "name": "Italy",
+        "lat": 42.83,
+        "lon": 12.83
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/12/Giacomo-Puccini.jpg",
+      "firstSeenAt": "2026-12-22T08:00:00.000Z",
+      "isNew": false,
+      "score": 82
+    },
+    {
       "id": "s-9da8c8f8",
       "title": "This bacteria-powered computer gets more powerful as it grows",
       "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
@@ -883,6 +868,25 @@
       "firstSeenAt": "2026-12-22T03:47:23.000Z",
       "isNew": false,
       "score": 86
+    },
+    {
+      "id": "s-a4c92161",
+      "title": "A Harvard psychiatrist and Zen priest on why you might not need resolutions this year",
+      "url": "https://www.optimistdaily.com/2026/12/a-harvard-psychiatrist-and-zen-priest-on-why-you-might-not-need-resolutions-this-year/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Every January, it feels like every industry is geared toward pointing out what's wrong with us. Lose the weight, clear the clutter, chase the promotion. New Year's resolutions arrive wrapped in the language of improvement, and the unspoken mes",
+      "date": "2026-12-23T00:00:04.000Z",
+      "category": "Community",
+      "region": "Americas",
+      "location": {
+        "name": "Boston, USA",
+        "lat": 42.36,
+        "lon": -71.06
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/cropped-image-woman-cozy-grey-Depositphotos_769424744_S.jpg",
+      "firstSeenAt": "2026-12-25T14:37:00.517Z",
+      "isNew": false,
+      "score": 83
     },
     {
       "id": "s-13382261",
@@ -904,53 +908,38 @@
       "score": 80
     },
     {
-      "id": "s-e5d4304c",
-      "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
-      "source": "ScienceDaily",
-      "summary": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technol",
-      "date": "2026-12-21T13:00:53.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/disintegrating-dna.webp",
-      "firstSeenAt": "2026-12-26T00:23:40.656Z",
-      "isNew": true,
-      "score": 83
-    },
-    {
-      "id": "s-63135e3b",
-      "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
-      "source": "ScienceDaily",
-      "summary": "Scientists have discovered a previously unknown genetic cause of diabetes in babies lurking within an overlooked region of human DNA. Mutations in two genes that do not produce proteins were found to disrupt around 800 other genes, many connected to the immune system. The breakth",
-      "date": "2026-12-21T12:46:52.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/biological-dna-structure-with-gene-mutation.webp",
-      "firstSeenAt": "2026-12-26T00:23:40.656Z",
-      "isNew": true,
-      "score": 83
-    },
-    {
-      "id": "s-27e8dd8c",
-      "title": "Prague Reproduces Kindergarten Christmas Drawings as Festive Lights–12 in All",
-      "url": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
+      "id": "s-36cd25cf",
+      "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
+      "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
       "source": "Good News Network",
-      "summary": "Christmas decorations that faithfully replicated the drawings of kindergarteners are lighting up the streets of Prague’s third district. Seven new designs joined five installations introduced last year, continuing a project that gives the district’s youngest residents a chance to",
-      "date": "2026-12-21T14:00:49.000Z",
-      "category": "Community",
-      "region": "Europe",
+      "summary": "Clearing two hurdles in one jump, an Ohio city has reined in a water utility's power consumption with a floating solar panel array on its reservoir. Generating the same amount of power with half the land as a conventional solar farm, the 2 megawatt array also saved the city 3.5 a",
+      "date": "2026-12-21T19:30:28.000Z",
+      "category": "Climate",
+      "region": "Americas",
       "location": {
-        "name": "Czechia",
-        "lat": 50.08,
-        "lon": 14.44
+        "name": "Ohio, USA",
+        "lat": 40.42,
+        "lon": -82.91
       },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Prague-3-municipal-district-e1797844078503.jpg",
-      "firstSeenAt": "2026-12-21T14:00:49.000Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Limas-2MW-floating-solar-panel-array-credit-retrieved-from-D3Energy.jpg",
+      "firstSeenAt": "2026-12-26T06:25:25.034Z",
+      "isNew": true,
+      "score": 88
+    },
+    {
+      "id": "s-f0e99a67",
+      "title": "This food packaging breaks down like an orange peel, and it's made from seaweed",
+      "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March. Alaagi, the Halifax company behind it, has 13 letters of intent from Canadian retailers and food companies worth 26 m",
+      "date": "2026-12-22T00:00:31.000Z",
+      "category": "Climate",
+      "region": "Americas",
+      "location": null,
+      "image": "https://www.optimistdaily.com/wp-content/uploads/underwater-california-kelp-forest-Depositphotos_60152311_S.jpg",
+      "firstSeenAt": "2026-12-25T14:37:00.517Z",
       "isNew": false,
-      "score": 82
+      "score": 83
     },
     {
       "id": "s-b136fad5",
@@ -970,6 +959,21 @@
       "firstSeenAt": "2026-12-21T16:40:35.000Z",
       "isNew": false,
       "score": 82
+    },
+    {
+      "id": "s-e5d4304c",
+      "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+      "source": "ScienceDaily",
+      "summary": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technol",
+      "date": "2026-12-21T13:00:53.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/disintegrating-dna.webp",
+      "firstSeenAt": "2026-12-26T00:23:40.656Z",
+      "isNew": false,
+      "score": 83
     }
   ]
 }
