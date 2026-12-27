@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-26T18:17:39.820Z",
+  "updated": "2026-12-27T00:19:21.382Z",
   "bounty": "https://poidh.xyz/base/bounty/1627",
   "stats": {
     "fetched": 265,
     "verified": 48,
     "rejected": 50,
-    "newCount": 7,
+    "newCount": 3,
     "locatedCount": 32,
     "imageCount": 48,
     "sourcesActive": [
@@ -19,21 +19,20 @@
       "ESA Space"
     ],
     "regionCounts": {
-      "Americas": 22,
-      "Europe": 5,
+      "Americas": 20,
+      "Europe": 6,
       "Africa": 2,
       "Asia-Pacific": 2,
-      "Global": 17
+      "Global": 18
     },
     "categoryCounts": {
       "Community": 9,
-      "Science": 3,
-      "Culture": 7,
-      "Health": 9,
+      "Science": 5,
       "Space": 11,
+      "Health": 8,
+      "Culture": 8,
       "Wildlife": 3,
-      "Climate": 5,
-      "Tech": 1
+      "Climate": 4
     }
   },
   "rejectedSample": [
@@ -131,89 +130,25 @@
       "location": null,
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2f875b2a89dbe9f3bf0e80_Good-News-This-Week-December-26-2026.jpg",
       "firstSeenAt": "2026-12-26T18:17:39.820Z",
-      "isNew": true,
+      "isNew": false,
       "score": 83
     },
     {
-      "id": "s-0badfc75",
-      "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
-      "source": "ScienceDaily",
-      "summary": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil,",
-      "date": "2026-12-26T04:28:36.000Z",
+      "id": "s-144a8a22",
+      "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
+      "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+      "source": "Good News Network",
+      "summary": "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year. Named after the university’s badger mascot, Bucky’s Tuition Promise has already covered tuition and fees for 8,462 Wisconsin studen",
+      "date": "2026-12-26T20:10:48.000Z",
       "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/tomlinsoniella-pedicellata.webp",
-      "firstSeenAt": "2026-12-26T18:17:39.820Z",
-      "isNew": true,
-      "score": 86
-    },
-    {
-      "id": "s-33dade40",
-      "title": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
-      "url": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
-      "source": "Good News Network",
-      "summary": "A lucky lotto winner who bought a billiard table with his winnings is celebrating again—after becoming a world champion in the sport. Neil Jones won the WPA Blackball World Finals in South Africa on October 28. The 62-year-old former tradesman had less than $20 in his pocket when",
-      "date": "2026-12-26T16:18:55.000Z",
-      "category": "Community",
-      "region": "Africa",
+      "region": "Americas",
       "location": {
-        "name": "South Africa",
-        "lat": -30.56,
-        "lon": 22.94
+        "name": "Wisconsin, USA",
+        "lat": 43.78,
+        "lon": -88.79
       },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/billiard-pool-champion-Neil-Jones-by-Tom-Maddick-via-SWNS.jpeg",
-      "firstSeenAt": "2026-12-26T18:17:39.820Z",
-      "isNew": true,
-      "score": 85
-    },
-    {
-      "id": "s-93f71da3",
-      "title": "Good News in History, December 26",
-      "url": "https://www.goodnewsnetwork.org/events061226/",
-      "source": "Good News Network",
-      "summary": "48 years ago today, the inaugural Dakar Rally Raid was staged, with the course stretching from Paris, France, to Dakar, Senegal. 182 vehicles took the start of the inaugural rally in Paris, with 74 surviving the 10,000-kilometer (6,200 mi) trip to Dakar while crossing terrains su",
-      "date": "2026-12-26T08:00:00.000Z",
-      "category": "Culture",
-      "region": "Europe",
-      "location": {
-        "name": "Senegal",
-        "lat": 14.5,
-        "lon": -14.45
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2022/12/Dakar_Rally-Copy.jpg",
-      "firstSeenAt": "2026-12-26T12:22:55.478Z",
-      "isNew": true,
-      "score": 85
-    },
-    {
-      "id": "s-711642d0",
-      "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
-      "url": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
-      "source": "Good News Network",
-      "summary": "Eating moderate amounts of hard cheese is not bad for the heart after all, according to new research. To the contrary, the analysis shows it can be part of a healthy diet. Some people avoid cheeses as they are high in calories and contain saturated fats and sodium. But a review o",
-      "date": "2026-12-26T14:51:38.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/cheddar-cheese-on-plate-released-by-Penn-State-via-SWNS.jpg",
-      "firstSeenAt": "2026-12-26T18:17:39.820Z",
-      "isNew": true,
-      "score": 85
-    },
-    {
-      "id": "s-047a6e38",
-      "title": "Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
-      "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-26-2026/",
-      "source": "Good News Network",
-      "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob’s Free Will Astrology, is a syndicated weekly column appearing in over a hundred",
-      "date": "2026-12-26T11:00:00.000Z",
-      "category": "Culture",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg",
-      "firstSeenAt": "2026-12-26T12:22:55.478Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/University-of-Wisconsin-Madison-campus-by-Taylor-Wolfram-and-UW%E2%80%93Madison-cropped.jpeg",
+      "firstSeenAt": "2026-12-27T00:19:21.382Z",
       "isNew": true,
       "score": 88
     },
@@ -237,6 +172,51 @@
       "score": 90
     },
     {
+      "id": "s-0badfc75",
+      "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "source": "ScienceDaily",
+      "summary": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil,",
+      "date": "2026-12-26T04:28:36.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/tomlinsoniella-pedicellata.webp",
+      "firstSeenAt": "2026-12-26T18:17:39.820Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-0434f347",
+      "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+      "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+      "source": "Good News Network",
+      "summary": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa's sleigh then used it to collect and deliver Christmas gifts for families in need. Lease End helps drivers make the big decisions at the end of their car le",
+      "date": "2026-12-25T19:00:31.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/screengrab-Lease-End-via-YouTube.jpg",
+      "firstSeenAt": "2026-12-26T00:23:40.656Z",
+      "isNew": false,
+      "score": 88
+    },
+    {
+      "id": "s-a9441ef9",
+      "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+      "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+      "source": "Good News Network",
+      "summary": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work. One might not imagine the country with the highest-average elevation on Earth to be at much of a risk for malaria, but it was on",
+      "date": "2026-12-25T16:30:16.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Unsplash-collage-.jpg",
+      "firstSeenAt": "2026-12-25T16:56:24.335Z",
+      "isNew": false,
+      "score": 88
+    },
+    {
       "id": "s-f3fbf924",
       "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
       "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
@@ -256,38 +236,72 @@
       "score": 86
     },
     {
-      "id": "s-a9441ef9",
-      "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
-      "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+      "id": "s-711642d0",
+      "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
+      "url": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
       "source": "Good News Network",
-      "summary": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work. One might not imagine the country with the highest-average elevation on Earth to be at much of a risk for malaria, but it was on",
-      "date": "2026-12-25T16:30:16.000Z",
+      "summary": "Eating moderate amounts of hard cheese is not bad for the heart after all, according to new research. To the contrary, the analysis shows it can be part of a healthy diet. Some people avoid cheeses as they are high in calories and contain saturated fats and sodium. But a review o",
+      "date": "2026-12-26T14:51:38.000Z",
       "category": "Health",
       "region": "Global",
       "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Unsplash-collage-.jpg",
-      "firstSeenAt": "2026-12-25T16:56:24.335Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/cheddar-cheese-on-plate-released-by-Penn-State-via-SWNS.jpg",
+      "firstSeenAt": "2026-12-26T18:17:39.820Z",
       "isNew": false,
-      "score": 88
+      "score": 85
     },
     {
-      "id": "s-8d0a3884",
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "source": "NASA",
-      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brie",
-      "date": "2026-12-25T05:05:00.000Z",
-      "category": "Space",
-      "region": "Americas",
+      "id": "s-33dade40",
+      "title": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
+      "url": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
+      "source": "Good News Network",
+      "summary": "A lucky lotto winner who bought a billiard table with his winnings is celebrating again—after becoming a world champion in the sport. Neil Jones won the WPA Blackball World Finals in South Africa on October 28. The 62-year-old former tradesman had less than $20 in his pocket when",
+      "date": "2026-12-26T16:18:55.000Z",
+      "category": "Community",
+      "region": "Africa",
       "location": {
-        "name": "Washington, USA (NASA)",
-        "lat": 38.88,
-        "lon": -77.02
+        "name": "South Africa",
+        "lat": -30.56,
+        "lon": 22.94
       },
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
-      "firstSeenAt": "2026-12-25T18:25:55.669Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/billiard-pool-champion-Neil-Jones-by-Tom-Maddick-via-SWNS.jpeg",
+      "firstSeenAt": "2026-12-26T18:17:39.820Z",
       "isNew": false,
-      "score": 90
+      "score": 85
+    },
+    {
+      "id": "s-93f71da3",
+      "title": "Good News in History, December 26",
+      "url": "https://www.goodnewsnetwork.org/events061226/",
+      "source": "Good News Network",
+      "summary": "48 years ago today, the inaugural Dakar Rally Raid was staged, with the course stretching from Paris, France, to Dakar, Senegal. 182 vehicles took the start of the inaugural rally in Paris, with 74 surviving the 10,000-kilometer (6,200 mi) trip to Dakar while crossing terrains su",
+      "date": "2026-12-26T08:00:00.000Z",
+      "category": "Culture",
+      "region": "Europe",
+      "location": {
+        "name": "Senegal",
+        "lat": 14.5,
+        "lon": -14.45
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2022/12/Dakar_Rally-Copy.jpg",
+      "firstSeenAt": "2026-12-26T12:22:55.478Z",
+      "isNew": false,
+      "score": 85
+    },
+    {
+      "id": "s-047a6e38",
+      "title": "Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+      "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-26-2026/",
+      "source": "Good News Network",
+      "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob’s Free Will Astrology, is a syndicated weekly column appearing in over a hundred",
+      "date": "2026-12-26T11:00:00.000Z",
+      "category": "Culture",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg",
+      "firstSeenAt": "2026-12-26T12:22:55.478Z",
+      "isNew": false,
+      "score": 88
     },
     {
       "id": "s-c66e9ff8",
@@ -309,19 +323,23 @@
       "score": 85
     },
     {
-      "id": "s-0434f347",
-      "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
-      "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
-      "source": "Good News Network",
-      "summary": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa's sleigh then used it to collect and deliver Christmas gifts for families in need. Lease End helps drivers make the big decisions at the end of their car le",
-      "date": "2026-12-25T19:00:31.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/screengrab-Lease-End-via-YouTube.jpg",
-      "firstSeenAt": "2026-12-26T00:23:40.656Z",
+      "id": "s-8d0a3884",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "source": "NASA",
+      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brie",
+      "date": "2026-12-25T05:05:00.000Z",
+      "category": "Space",
+      "region": "Americas",
+      "location": {
+        "name": "Washington, USA (NASA)",
+        "lat": 38.88,
+        "lon": -77.02
+      },
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
+      "firstSeenAt": "2026-12-25T18:25:55.669Z",
       "isNew": false,
-      "score": 88
+      "score": 90
     },
     {
       "id": "s-6608b62d",
@@ -339,51 +357,17 @@
       "score": 86
     },
     {
-      "id": "s-14ec0f00",
-      "title": "Scientists discover a surprisingly human trait in baboons",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-      "source": "ScienceDaily",
-      "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
-      "date": "2026-12-24T10:24:55.000Z",
-      "category": "Wildlife",
+      "id": "s-00ed16d2",
+      "title": "Good News in History, December 25",
+      "url": "https://www.goodnewsnetwork.org/events061225/",
+      "source": "Good News Network",
+      "summary": "This daily column at GNN.org features all the good news, anniversaries and notable birthdays from this day in history—December 25.",
+      "date": "2026-12-25T08:00:00.000Z",
+      "category": "Culture",
       "region": "Global",
       "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/guinea-baboons.webp",
-      "firstSeenAt": "2026-12-24T10:24:55.000Z",
-      "isNew": false,
-      "score": 83
-    },
-    {
-      "id": "s-62b2959d",
-      "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
-      "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
-      "source": "Good News Network",
-      "summary": "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world's largest metropolises. Over the past decade, Seoul scientists have recorded the gradual return of the Eurasian river otter to the Han River, with a solitary individual in ",
-      "date": "2026-12-24T16:30:59.000Z",
-      "category": "Wildlife",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "Seoul, South Korea",
-        "lat": 37.57,
-        "lon": 126.98
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-pair-of-otters-in-the-Han-River-in-Seoul-Image-by-%C2%A9-hangnamori-via-iNaturalist-CC-BY-NC-4.0.jpg",
-      "firstSeenAt": "2026-12-24T16:30:59.000Z",
-      "isNew": false,
-      "score": 82
-    },
-    {
-      "id": "s-bba4d7c9",
-      "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
-      "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
-      "source": "Good News Network",
-      "summary": "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside. They brought out a 2-year-old, a 4-year-old and the children's grandmother, then gave the shivering kids their own sweatshirts. Kevin Dennis, George Ridener and Michael Talley are se",
-      "date": "2026-12-24T15:00:26.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-27.jpg",
-      "firstSeenAt": "2026-12-24T15:00:26.000Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/02/Washington_Crossing_the_Delaware_by_Emanuel_Leutze_MMA-NYC_1851-Copy.jpg",
+      "firstSeenAt": "2026-12-25T08:00:00.000Z",
       "isNew": false,
       "score": 85
     },
@@ -407,25 +391,6 @@
       "score": 85
     },
     {
-      "id": "s-a387f6e4",
-      "title": "Thailand's bigger rooftop solar subsidy could make small systems free",
-      "url": "https://www.optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Thailand will now pay up to 75,000 baht (about $2,170) toward a household's rooftop solar panels, a 50 percent jump from the original grant, and it has opened the rooftop solar subsidy to systems as small as 3 kilowatts. For many families, tha",
-      "date": "2026-12-24T00:00:05.000Z",
-      "category": "Climate",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "Thailand",
-        "lat": 15.87,
-        "lon": 100.99
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/solar-panels-on-the-roof-Depositphotos_61882185_S.jpg",
-      "firstSeenAt": "2026-12-25T14:37:00.517Z",
-      "isNew": false,
-      "score": 89
-    },
-    {
       "id": "s-cd77e614",
       "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
       "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
@@ -445,21 +410,17 @@
       "score": 84
     },
     {
-      "id": "s-089d5752",
-      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+      "id": "s-14ec0f00",
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
       "source": "ScienceDaily",
-      "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
-      "date": "2026-12-24T05:33:48.000Z",
-      "category": "Health",
-      "region": "Americas",
-      "location": {
-        "name": "California, USA",
-        "lat": 36.78,
-        "lon": -119.42
-      },
-      "image": "https://www.sciencedaily.com/images/1920/anatomy-vagus-nerve-digestive-system.webp",
-      "firstSeenAt": "2026-12-24T05:33:48.000Z",
+      "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+      "date": "2026-12-24T10:24:55.000Z",
+      "category": "Wildlife",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/guinea-baboons.webp",
+      "firstSeenAt": "2026-12-24T10:24:55.000Z",
       "isNew": false,
       "score": 83
     },
@@ -477,25 +438,6 @@
       "firstSeenAt": "2026-12-24T08:00:00.000Z",
       "isNew": false,
       "score": 85
-    },
-    {
-      "id": "s-6fce98a4",
-      "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
-      "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
-      "source": "Good Good Good",
-      "summary": "The Maryland Deaf Community Center opened in August 2026, and it’s already proved to be a foundational part of the community for Deaf families in Frederick.",
-      "date": "2026-12-23T21:20:00.000Z",
-      "category": "Health",
-      "region": "Americas",
-      "location": {
-        "name": "Maryland, USA",
-        "lat": 39,
-        "lon": -76.85
-      },
-      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2c3a77db8259ba27b46cd4_6b2c3a76db8259ba27b46cb6_deaf-santa-claus-frederick-maryland-featured-4.webp",
-      "firstSeenAt": "2026-12-25T14:37:00.517Z",
-      "isNew": false,
-      "score": 87
     },
     {
       "id": "s-44a238c0",
@@ -517,6 +459,44 @@
       "score": 90
     },
     {
+      "id": "s-089d5752",
+      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+      "source": "ScienceDaily",
+      "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+      "date": "2026-12-24T05:33:48.000Z",
+      "category": "Health",
+      "region": "Americas",
+      "location": {
+        "name": "California, USA",
+        "lat": 36.78,
+        "lon": -119.42
+      },
+      "image": "https://www.sciencedaily.com/images/1920/anatomy-vagus-nerve-digestive-system.webp",
+      "firstSeenAt": "2026-12-24T05:33:48.000Z",
+      "isNew": false,
+      "score": 83
+    },
+    {
+      "id": "s-6fce98a4",
+      "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
+      "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
+      "source": "Good Good Good",
+      "summary": "The Maryland Deaf Community Center opened in August 2026, and it’s already proved to be a foundational part of the community for Deaf families in Frederick.",
+      "date": "2026-12-23T21:20:00.000Z",
+      "category": "Health",
+      "region": "Americas",
+      "location": {
+        "name": "Maryland, USA",
+        "lat": 39,
+        "lon": -76.85
+      },
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2c3a77db8259ba27b46cd4_6b2c3a76db8259ba27b46cb6_deaf-santa-claus-frederick-maryland-featured-4.webp",
+      "firstSeenAt": "2026-12-25T14:37:00.517Z",
+      "isNew": false,
+      "score": 87
+    },
+    {
       "id": "s-0092c554",
       "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
       "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
@@ -534,6 +514,25 @@
       "firstSeenAt": "2026-12-25T18:25:55.669Z",
       "isNew": false,
       "score": 84
+    },
+    {
+      "id": "s-62b2959d",
+      "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+      "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+      "source": "Good News Network",
+      "summary": "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world's largest metropolises. Over the past decade, Seoul scientists have recorded the gradual return of the Eurasian river otter to the Han River, with a solitary individual in ",
+      "date": "2026-12-24T16:30:59.000Z",
+      "category": "Wildlife",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "Seoul, South Korea",
+        "lat": 37.57,
+        "lon": 126.98
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-pair-of-otters-in-the-Han-River-in-Seoul-Image-by-%C2%A9-hangnamori-via-iNaturalist-CC-BY-NC-4.0.jpg",
+      "firstSeenAt": "2026-12-24T16:30:59.000Z",
+      "isNew": false,
+      "score": 82
     },
     {
       "id": "s-c1b642f0",
@@ -555,34 +554,19 @@
       "score": 84
     },
     {
-      "id": "s-00ed16d2",
-      "title": "Good News in History, December 25",
-      "url": "https://www.goodnewsnetwork.org/events061225/",
+      "id": "s-bba4d7c9",
+      "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+      "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
       "source": "Good News Network",
-      "summary": "This daily column at GNN.org features all the good news, anniversaries and notable birthdays from this day in history—December 25.",
-      "date": "2026-12-25T08:00:00.000Z",
-      "category": "Culture",
+      "summary": "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside. They brought out a 2-year-old, a 4-year-old and the children's grandmother, then gave the shivering kids their own sweatshirts. Kevin Dennis, George Ridener and Michael Talley are se",
+      "date": "2026-12-24T15:00:26.000Z",
+      "category": "Community",
       "region": "Global",
       "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/02/Washington_Crossing_the_Delaware_by_Emanuel_Leutze_MMA-NYC_1851-Copy.jpg",
-      "firstSeenAt": "2026-12-25T08:00:00.000Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-27.jpg",
+      "firstSeenAt": "2026-12-24T15:00:26.000Z",
       "isNew": false,
       "score": 85
-    },
-    {
-      "id": "s-90e114f9",
-      "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-      "source": "ScienceDaily",
-      "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventio",
-      "date": "2026-12-23T17:27:40.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/strong-flexible-transparent-wood.webp",
-      "firstSeenAt": "2026-12-25T14:20:02.907Z",
-      "isNew": false,
-      "score": 86
     },
     {
       "id": "s-43398ad9",
@@ -604,21 +588,6 @@
       "score": 82
     },
     {
-      "id": "s-fbbe641c",
-      "title": "Latest updates: BepiColombo's arrival at Mercury",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-      "source": "ESA Space",
-      "summary": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
-      "date": "2026-12-23T09:00:00.000Z",
-      "category": "Climate",
-      "region": "Global",
-      "location": null,
-      "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
-      "firstSeenAt": "2026-12-25T14:37:00.517Z",
-      "isNew": false,
-      "score": 87
-    },
-    {
       "id": "s-7980afe3",
       "title": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
       "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
@@ -638,6 +607,55 @@
       "score": 90
     },
     {
+      "id": "s-90e114f9",
+      "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+      "source": "ScienceDaily",
+      "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventio",
+      "date": "2026-12-23T17:27:40.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/strong-flexible-transparent-wood.webp",
+      "firstSeenAt": "2026-12-25T14:20:02.907Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-fbbe641c",
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "source": "ESA Space",
+      "summary": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
+      "date": "2026-12-23T09:00:00.000Z",
+      "category": "Climate",
+      "region": "Global",
+      "location": null,
+      "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
+      "firstSeenAt": "2026-12-25T14:37:00.517Z",
+      "isNew": false,
+      "score": 87
+    },
+    {
+      "id": "s-607e628d",
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+      "source": "NASA",
+      "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explan",
+      "date": "2026-12-23T05:05:00.000Z",
+      "category": "Space",
+      "region": "Global",
+      "location": {
+        "name": "Washington, USA (NASA)",
+        "lat": 38.88,
+        "lon": -77.02
+      },
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/snr_g1562_57_original.png?w=2048&h=1737&fit=clip",
+      "firstSeenAt": "2026-12-25T18:25:55.669Z",
+      "isNew": false,
+      "score": 84
+    },
+    {
       "id": "s-a91ec1c6",
       "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
       "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
@@ -651,25 +669,6 @@
       "firstSeenAt": "2026-12-23T16:00:04.000Z",
       "isNew": false,
       "score": 82
-    },
-    {
-      "id": "s-35d8f55e",
-      "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
-      "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
-      "source": "Good News Network",
-      "summary": "The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation. Costing a consortium of energy companies a handsome $5 billion, when all 95 of the planned offshore turbines are assembled and ope",
-      "date": "2026-12-23T12:30:38.000Z",
-      "category": "Climate",
-      "region": "Europe",
-      "location": {
-        "name": "United Kingdom",
-        "lat": 54,
-        "lon": -2
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/East-Anglia-Three-under-construction-credit-Masdar.jpg",
-      "firstSeenAt": "2026-12-23T12:30:38.000Z",
-      "isNew": false,
-      "score": 85
     },
     {
       "id": "s-43e6d1b0",
@@ -691,42 +690,42 @@
       "score": 82
     },
     {
-      "id": "s-e0089e81",
-      "title": "Old mice regained youthful bone-building cells after three months of this treatment",
-      "url": "https://www.optimistdaily.com/2026/12/old-mice-regained-youthful-bone-building-cells-after-three-months-of-this-treatment/",
+      "id": "s-a387f6e4",
+      "title": "Thailand's bigger rooftop solar subsidy could make small systems free",
+      "url": "https://www.optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free/",
       "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM After three months of injections, older male mice treated with an experimental compound for aging bones had more than 50 percent more spongy bone in their thigh bones than untreated mice, according to a new study in Bone Research from the Univ",
-      "date": "2026-12-23T00:00:49.000Z",
-      "category": "Health",
-      "region": "Americas",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Thailand will now pay up to 75,000 baht (about $2,170) toward a household's rooftop solar panels, a 50 percent jump from the original grant, and it has opened the rooftop solar subsidy to systems as small as 3 kilowatts. For many families, tha",
+      "date": "2026-12-24T00:00:05.000Z",
+      "category": "Climate",
+      "region": "Asia-Pacific",
       "location": {
-        "name": "California, USA",
-        "lat": 36.78,
-        "lon": -119.42
+        "name": "Thailand",
+        "lat": 15.87,
+        "lon": 100.99
       },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/spongy-bone-tissue-affected-by-Depositphotos_159076142_S.jpg",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/solar-panels-on-the-roof-Depositphotos_61882185_S.jpg",
       "firstSeenAt": "2026-12-25T14:37:00.517Z",
       "isNew": false,
-      "score": 83
+      "score": 89
     },
     {
-      "id": "s-356e0a8b",
-      "title": "Infinite scroll on trial: why TikTok and Meta are being forced to redesign",
-      "url": "https://www.optimistdaily.com/2026/12/infinite-scroll-on-trial-why-tiktok-and-meta-are-being-forced-to-redesign/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For years, the argument about social media and young people usually centered on content: what kids see, who they talk to, what gets taken down. This month, the focus shifted in an important way. On two continents, the companies were made to an",
-      "date": "2026-12-23T00:00:20.000Z",
-      "category": "Community",
+      "id": "s-35d8f55e",
+      "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
+      "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
+      "source": "Good News Network",
+      "summary": "The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation. Costing a consortium of energy companies a handsome $5 billion, when all 95 of the planned offshore turbines are assembled and ope",
+      "date": "2026-12-23T12:30:38.000Z",
+      "category": "Climate",
       "region": "Europe",
       "location": {
-        "name": "Europe",
-        "lat": 49,
-        "lon": 14
+        "name": "United Kingdom",
+        "lat": 54,
+        "lon": -2
       },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/teenage-girl-using-smartphone-while-Depositphotos_667668812_S.jpg",
-      "firstSeenAt": "2026-12-25T14:37:00.517Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/East-Anglia-Three-under-construction-credit-Masdar.jpg",
+      "firstSeenAt": "2026-12-23T12:30:38.000Z",
       "isNew": false,
-      "score": 83
+      "score": 85
     },
     {
       "id": "s-3fa614a4",
@@ -744,20 +743,20 @@
       "score": 88
     },
     {
-      "id": "s-607e628d",
-      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+      "id": "s-b4cd195f",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
       "source": "NASA",
-      "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explan",
-      "date": "2026-12-23T05:05:00.000Z",
+      "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begi",
+      "date": "2026-12-22T22:28:49.000Z",
       "category": "Space",
-      "region": "Global",
+      "region": "Americas",
       "location": {
         "name": "Washington, USA (NASA)",
         "lat": 38.88,
         "lon": -77.02
       },
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/snr_g1562_57_original.png?w=2048&h=1737&fit=clip",
+      "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
       "firstSeenAt": "2026-12-25T18:25:55.669Z",
       "isNew": false,
       "score": 84
@@ -782,44 +781,6 @@
       "score": 87
     },
     {
-      "id": "s-b4cd195f",
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-      "source": "NASA",
-      "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begi",
-      "date": "2026-12-22T22:28:49.000Z",
-      "category": "Space",
-      "region": "Americas",
-      "location": {
-        "name": "Washington, USA (NASA)",
-        "lat": 38.88,
-        "lon": -77.02
-      },
-      "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-      "firstSeenAt": "2026-12-25T18:25:55.669Z",
-      "isNew": false,
-      "score": 84
-    },
-    {
-      "id": "s-2197b209",
-      "title": "‘Tatas for Toys’ strippers break own record, raising $70K for hospitalized children",
-      "url": "https://www.goodgoodgood.co/articles/tatas-for-toys-portland-record-breaking-2026",
-      "source": "Good Good Good",
-      "summary": "On December 18, Tatas for Toys hosted their 16th annual fundraiser at the Aladdin Theater in Portland, Oregon.",
-      "date": "2026-12-22T19:46:00.000Z",
-      "category": "Culture",
-      "region": "Americas",
-      "location": {
-        "name": "Oregon, USA",
-        "lat": 43.8,
-        "lon": -120.55
-      },
-      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2ad33470ace2533e2876e2_6b2ad333a52532a90f6177fb_tatas-for-toys-portland-record-breaking-2026-featured-2.webp",
-      "firstSeenAt": "2026-12-25T14:37:00.517Z",
-      "isNew": false,
-      "score": 83
-    },
-    {
       "id": "s-a4c92161",
       "title": "A Harvard psychiatrist and Zen priest on why you might not need resolutions this year",
       "url": "https://www.optimistdaily.com/2026/12/a-harvard-psychiatrist-and-zen-priest-on-why-you-might-not-need-resolutions-this-year/",
@@ -839,21 +800,21 @@
       "score": 83
     },
     {
-      "id": "s-2e89f005",
-      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-      "source": "ScienceDaily",
-      "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-      "date": "2026-12-22T15:37:12.000Z",
-      "category": "Health",
+      "id": "s-2197b209",
+      "title": "‘Tatas for Toys’ strippers break own record, raising $70K for hospitalized children",
+      "url": "https://www.goodgoodgood.co/articles/tatas-for-toys-portland-record-breaking-2026",
+      "source": "Good Good Good",
+      "summary": "On December 18, Tatas for Toys hosted their 16th annual fundraiser at the Aladdin Theater in Portland, Oregon.",
+      "date": "2026-12-22T19:46:00.000Z",
+      "category": "Culture",
       "region": "Americas",
       "location": {
-        "name": "California, USA",
-        "lat": 36.78,
-        "lon": -119.42
+        "name": "Oregon, USA",
+        "lat": 43.8,
+        "lon": -120.55
       },
-      "image": "https://www.sciencedaily.com/images/1920/woman-anti-aging-beauty-treatment-face-close-up.webp",
-      "firstSeenAt": "2026-12-22T15:37:12.000Z",
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2ad33470ace2533e2876e2_6b2ad333a52532a90f6177fb_tatas-for-toys-portland-record-breaking-2026-featured-2.webp",
+      "firstSeenAt": "2026-12-25T14:37:00.517Z",
       "isNew": false,
       "score": 83
     },
@@ -877,25 +838,6 @@
       "score": 85
     },
     {
-      "id": "s-e3ee12d5",
-      "title": "New York Becomes Second US City to Ban Surveillance Pricing",
-      "url": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
-      "source": "Good News Network",
-      "summary": "New York City became the second city in the nation to ban 'personalized' pricing practices by online retailers after legislation passed in mid-December. Personalized or dynamic pricing is often referred to by critics as 'surveillance' pricing, as it's characterized by setting pri",
-      "date": "2026-12-22T12:00:45.000Z",
-      "category": "Tech",
-      "region": "Americas",
-      "location": {
-        "name": "New York, USA",
-        "lat": 40.71,
-        "lon": -74.01
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/04/Grocery-shopping-by-Ramses-Cervantes-For-Unsplash-ALJenyLIJXg.jpg",
-      "firstSeenAt": "2026-12-22T12:00:45.000Z",
-      "isNew": false,
-      "score": 82
-    },
-    {
       "id": "s-e460b554",
       "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
       "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
@@ -913,6 +855,25 @@
       "firstSeenAt": "2026-12-22T16:30:48.000Z",
       "isNew": false,
       "score": 82
+    },
+    {
+      "id": "s-2e89f005",
+      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+      "source": "ScienceDaily",
+      "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+      "date": "2026-12-22T15:37:12.000Z",
+      "category": "Health",
+      "region": "Americas",
+      "location": {
+        "name": "California, USA",
+        "lat": 36.78,
+        "lon": -119.42
+      },
+      "image": "https://www.sciencedaily.com/images/1920/woman-anti-aging-beauty-treatment-face-close-up.webp",
+      "firstSeenAt": "2026-12-22T15:37:12.000Z",
+      "isNew": false,
+      "score": 83
     },
     {
       "id": "s-dc578319",
@@ -934,35 +895,73 @@
       "score": 82
     },
     {
-      "id": "s-f0e99a67",
-      "title": "This food packaging breaks down like an orange peel, and it's made from seaweed",
-      "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March. Alaagi, the Halifax company behind it, has 13 letters of intent from Canadian retailers and food companies worth 26 m",
-      "date": "2026-12-22T00:00:31.000Z",
-      "category": "Climate",
-      "region": "Americas",
+      "id": "s-9da8c8f8",
+      "title": "This bacteria-powered computer gets more powerful as it grows",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+      "source": "ScienceDaily",
+      "summary": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artif",
+      "date": "2026-12-22T03:47:23.000Z",
+      "category": "Science",
+      "region": "Global",
       "location": null,
-      "image": "https://www.optimistdaily.com/wp-content/uploads/underwater-california-kelp-forest-Depositphotos_60152311_S.jpg",
-      "firstSeenAt": "2026-12-26T18:17:39.820Z",
+      "image": "https://www.sciencedaily.com/images/1920/bacteria-powered-computer-processor.webp",
+      "firstSeenAt": "2026-12-27T00:19:21.382Z",
       "isNew": true,
-      "score": 83
+      "score": 86
     },
     {
-      "id": "s-bb4af173",
-      "title": "The science of surviving holiday sleep loss, from 10-minute naps to brisk walks",
-      "url": "https://www.optimistdaily.com/2026/12/the-science-of-surviving-holiday-sleep-loss-from-10-minute-naps-to-brisk-walks/",
+      "id": "s-e0089e81",
+      "title": "Old mice regained youthful bone-building cells after three months of this treatment",
+      "url": "https://www.optimistdaily.com/2026/12/old-mice-regained-youthful-bone-building-cells-after-three-months-of-this-treatment/",
       "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Sleep-deprived adults who napped or exercised after 30 hours awake scored about 22 percent higher on a memory test than those who rested without sleeping, according to a PNAS study of 54 healthy young adults. Both groups, of course, were still",
-      "date": "2026-12-22T00:00:33.000Z",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM After three months of injections, older male mice treated with an experimental compound for aging bones had more than 50 percent more spongy bone in their thigh bones than untreated mice, according to a new study in Bone Research from the Univ",
+      "date": "2026-12-23T00:00:49.000Z",
       "category": "Health",
       "region": "Americas",
       "location": {
-        "name": "Michigan, USA",
-        "lat": 44.31,
-        "lon": -85.6
+        "name": "California, USA",
+        "lat": 36.78,
+        "lon": -119.42
       },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/woman-brown-relaxing-winter-sitting-Depositphotos_851466940_S.jpg",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/spongy-bone-tissue-affected-by-Depositphotos_159076142_S.jpg",
+      "firstSeenAt": "2026-12-25T14:37:00.517Z",
+      "isNew": false,
+      "score": 83
+    },
+    {
+      "id": "s-f4739441",
+      "title": "Good News in History, December 22",
+      "url": "https://www.goodnewsnetwork.org/events061222/",
+      "source": "Good News Network",
+      "summary": "166 years ago today, Giacomo Puccini was born. Considered as the greatest composer of Italian opera in history alongside or perhaps just behind Verdi, his work includes many of the most-performed spectacles in Italian opera, including La Boheme, Tosca, Turandot, and Madame Butter",
+      "date": "2026-12-22T08:00:00.000Z",
+      "category": "Culture",
+      "region": "Europe",
+      "location": {
+        "name": "Italy",
+        "lat": 42.83,
+        "lon": 12.83
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/12/Giacomo-Puccini.jpg",
+      "firstSeenAt": "2026-12-27T00:19:21.382Z",
+      "isNew": true,
+      "score": 82
+    },
+    {
+      "id": "s-356e0a8b",
+      "title": "Infinite scroll on trial: why TikTok and Meta are being forced to redesign",
+      "url": "https://www.optimistdaily.com/2026/12/infinite-scroll-on-trial-why-tiktok-and-meta-are-being-forced-to-redesign/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For years, the argument about social media and young people usually centered on content: what kids see, who they talk to, what gets taken down. This month, the focus shifted in an important way. On two continents, the companies were made to an",
+      "date": "2026-12-23T00:00:20.000Z",
+      "category": "Community",
+      "region": "Europe",
+      "location": {
+        "name": "Europe",
+        "lat": 49,
+        "lon": 14
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/teenage-girl-using-smartphone-while-Depositphotos_667668812_S.jpg",
       "firstSeenAt": "2026-12-25T14:37:00.517Z",
       "isNew": false,
       "score": 83
