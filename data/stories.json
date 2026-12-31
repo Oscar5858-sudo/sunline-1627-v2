@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T23:00:04.507Z",
+  "updated": "2026-12-31T03:57:49.650Z",
   "bounty": "https://poidh.xyz/base/bounty/1627",
   "stats": {
     "fetched": 265,
     "verified": 48,
     "rejected": 56,
-    "newCount": 11,
-    "locatedCount": 26,
+    "newCount": 12,
+    "locatedCount": 25,
     "imageCount": 48,
     "sourcesActive": [
       "Good News Network",
@@ -19,19 +19,19 @@
       "ESA Space"
     ],
     "regionCounts": {
-      "Americas": 7,
+      "Americas": 6,
       "Europe": 8,
       "Africa": 2,
       "Asia-Pacific": 4,
-      "Global": 27
+      "Global": 28
     },
     "categoryCounts": {
       "Space": 7,
       "Wildlife": 4,
       "Tech": 1,
       "Health": 9,
-      "Community": 12,
-      "Science": 10,
+      "Community": 13,
+      "Science": 9,
       "Culture": 4,
       "Climate": 1
     }
@@ -237,25 +237,6 @@
       "score": 88
     },
     {
-      "id": "s-74da19d9",
-      "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
-      "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
-      "source": "Good News Network",
-      "summary": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country's northwest since the 90s. The medium-sized wild cat is also the first predator brought back under the country's ReWild Arabia program which seeks to restore he",
-      "date": "2026-12-30T16:30:14.000Z",
-      "category": "Wildlife",
-      "region": "Global",
-      "location": {
-        "name": "Saudi Arabia",
-        "lat": 23.89,
-        "lon": 45.08
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg",
-      "firstSeenAt": "2026-12-30T23:00:04.507Z",
-      "isNew": true,
-      "score": 94
-    },
-    {
       "id": "s-16c41363",
       "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
       "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
@@ -271,23 +252,23 @@
       "score": 86
     },
     {
-      "id": "s-bc5f509e",
-      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-      "source": "NASA",
-      "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brie",
-      "date": "2026-12-30T05:05:00.000Z",
-      "category": "Space",
-      "region": "Asia-Pacific",
+      "id": "s-74ff81f0",
+      "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
+      "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+      "source": "Good News Network",
+      "summary": "Brazil has recorded its lowest levels of deforestation in both the Amazon rainforest and the neighboring Cerrado savannah since monitoring began. The Amazon Basin lost just 1,288 square miles of forests between July of 2025 and 2026. That represents a 42% reduction from the previ",
+      "date": "2026-12-30T14:00:39.000Z",
+      "category": "Community",
+      "region": "Americas",
       "location": {
-        "name": "Washington, USA (NASA)",
-        "lat": 38.88,
-        "lon": -77.02
+        "name": "Brazil",
+        "lat": -10.33,
+        "lon": -53.2
       },
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=2048&h=2048&fit=clip",
-      "firstSeenAt": "2026-12-30T13:15:06.781Z",
-      "isNew": false,
-      "score": 90
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg",
+      "firstSeenAt": "2026-12-30T23:00:04.507Z",
+      "isNew": true,
+      "score": 88
     },
     {
       "id": "s-ff56e01d",
@@ -320,25 +301,6 @@
       "score": 88
     },
     {
-      "id": "s-2defd549",
-      "title": "Good News in History, December 30",
-      "url": "https://www.goodnewsnetwork.org/events061230/",
-      "source": "Good News Network",
-      "summary": "161 years ago today, author and poet Rudyard Kipling, was born. Beloved for his children’s stories, he wrote The Jungle Book at age 29 after settling in Vermont. 8 years later he became the world’s youngest Nobel Prize laureate for literature. Born to British parents in India, hi",
-      "date": "2026-12-30T08:00:00.000Z",
-      "category": "Culture",
-      "region": "Europe",
-      "location": {
-        "name": "India",
-        "lat": 20.59,
-        "lon": 78.96
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/12/Rudyard_Kipling_portrait.jpg",
-      "firstSeenAt": "2026-12-30T13:15:06.781Z",
-      "isNew": false,
-      "score": 85
-    },
-    {
       "id": "s-9fdfa66d",
       "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
       "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
@@ -352,6 +314,44 @@
       "firstSeenAt": "2026-12-30T23:00:04.507Z",
       "isNew": true,
       "score": 86
+    },
+    {
+      "id": "s-bc5f509e",
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+      "source": "NASA",
+      "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brie",
+      "date": "2026-12-30T05:05:00.000Z",
+      "category": "Space",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "Washington, USA (NASA)",
+        "lat": 38.88,
+        "lon": -77.02
+      },
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=2048&h=2048&fit=clip",
+      "firstSeenAt": "2026-12-30T13:15:06.781Z",
+      "isNew": false,
+      "score": 90
+    },
+    {
+      "id": "s-74da19d9",
+      "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+      "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+      "source": "Good News Network",
+      "summary": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country's northwest since the 90s. The medium-sized wild cat is also the first predator brought back under the country's ReWild Arabia program which seeks to restore he",
+      "date": "2026-12-30T16:30:14.000Z",
+      "category": "Wildlife",
+      "region": "Global",
+      "location": {
+        "name": "Saudi Arabia",
+        "lat": 23.89,
+        "lon": 45.08
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg",
+      "firstSeenAt": "2026-12-30T23:00:04.507Z",
+      "isNew": true,
+      "score": 94
     },
     {
       "id": "s-6e63e756",
@@ -390,6 +390,25 @@
       "firstSeenAt": "2026-12-30T13:15:06.781Z",
       "isNew": false,
       "score": 86
+    },
+    {
+      "id": "s-2defd549",
+      "title": "Good News in History, December 30",
+      "url": "https://www.goodnewsnetwork.org/events061230/",
+      "source": "Good News Network",
+      "summary": "161 years ago today, author and poet Rudyard Kipling, was born. Beloved for his children’s stories, he wrote The Jungle Book at age 29 after settling in Vermont. 8 years later he became the world’s youngest Nobel Prize laureate for literature. Born to British parents in India, hi",
+      "date": "2026-12-30T08:00:00.000Z",
+      "category": "Culture",
+      "region": "Europe",
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/12/Rudyard_Kipling_portrait.jpg",
+      "firstSeenAt": "2026-12-30T13:15:06.781Z",
+      "isNew": false,
+      "score": 85
     },
     {
       "id": "s-d7fcfb9d",
@@ -449,25 +468,6 @@
       "score": 89
     },
     {
-      "id": "s-74ff81f0",
-      "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
-      "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
-      "source": "Good News Network",
-      "summary": "Brazil has recorded its lowest levels of deforestation in both the Amazon rainforest and the neighboring Cerrado savannah since monitoring began. The Amazon Basin lost just 1,288 square miles of forests between July of 2025 and 2026. That represents a 42% reduction from the previ",
-      "date": "2026-12-30T14:00:39.000Z",
-      "category": "Community",
-      "region": "Americas",
-      "location": {
-        "name": "Brazil",
-        "lat": -10.33,
-        "lon": -53.2
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg",
-      "firstSeenAt": "2026-12-30T23:00:04.507Z",
-      "isNew": true,
-      "score": 88
-    },
-    {
       "id": "s-f82c85ef",
       "title": "Over 120K people have spread joy through the world’s largest happiness project",
       "url": "https://www.goodgoodgood.co/articles/big-joy-project-citizen-science-project",
@@ -481,36 +481,6 @@
       "firstSeenAt": "2026-12-29T22:53:46.981Z",
       "isNew": false,
       "score": 83
-    },
-    {
-      "id": "s-38f56d23",
-      "title": "The reality of living with OCD, and why we should talk about it more",
-      "url": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
-      "source": "Good Good Good",
-      "summary": "Author Meghan Cook was diagnosed with Checking and Harm OCD at age 21 and has lived with the daily realities of the disorder for over a decade.",
-      "date": "2026-12-29T20:41:00.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b341a9561df785cc98539b3_6b341a94351191bbb37540ef_obsessive-compulsive-disorder-finding-relief-intrusive-thoughts-featured.webp",
-      "firstSeenAt": "2026-12-29T22:53:46.981Z",
-      "isNew": false,
-      "score": 87
-    },
-    {
-      "id": "s-c5557adf",
-      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
-      "source": "ScienceDaily",
-      "summary": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with oth",
-      "date": "2026-12-29T15:02:37.000Z",
-      "category": "Wildlife",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/velociraptor-mongoliensis.webp",
-      "firstSeenAt": "2026-12-29T22:53:46.981Z",
-      "isNew": false,
-      "score": 89
     },
     {
       "id": "s-3ff9c1c5",
@@ -528,19 +498,19 @@
       "score": 86
     },
     {
-      "id": "s-258295e0",
-      "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
-      "source": "ScienceDaily",
-      "summary": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
-      "date": "2026-12-29T09:46:34.000Z",
-      "category": "Health",
+      "id": "s-38f56d23",
+      "title": "The reality of living with OCD, and why we should talk about it more",
+      "url": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
+      "source": "Good Good Good",
+      "summary": "Author Meghan Cook was diagnosed with Checking and Harm OCD at age 21 and has lived with the daily realities of the disorder for over a decade.",
+      "date": "2026-12-29T20:41:00.000Z",
+      "category": "Community",
       "region": "Global",
       "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/breast-cancer-study-baseline-to-progression.webp",
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b341a9561df785cc98539b3_6b341a94351191bbb37540ef_obsessive-compulsive-disorder-finding-relief-intrusive-thoughts-featured.webp",
       "firstSeenAt": "2026-12-29T22:53:46.981Z",
       "isNew": false,
-      "score": 86
+      "score": 87
     },
     {
       "id": "s-10847faa",
@@ -560,6 +530,36 @@
       "firstSeenAt": "2026-12-29T22:53:46.981Z",
       "isNew": false,
       "score": 85
+    },
+    {
+      "id": "s-c5557adf",
+      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+      "source": "ScienceDaily",
+      "summary": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with oth",
+      "date": "2026-12-29T15:02:37.000Z",
+      "category": "Wildlife",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/velociraptor-mongoliensis.webp",
+      "firstSeenAt": "2026-12-29T22:53:46.981Z",
+      "isNew": false,
+      "score": 89
+    },
+    {
+      "id": "s-db465011",
+      "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
+      "source": "ScienceDaily",
+      "summary": "Researchers have demonstrated that boosting quantum signals halfway through their journey makes transmission significantly more successful without reducing signal quality. The breakthrough could help overcome one of the biggest barriers to building a fast, long-distance quantum i",
+      "date": "2026-12-29T06:13:07.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/iot-telecommunication-technology-global-connections.webp",
+      "firstSeenAt": "2026-12-29T22:53:46.981Z",
+      "isNew": false,
+      "score": 89
     },
     {
       "id": "s-77294fd0",
@@ -600,34 +600,106 @@
       "score": 88
     },
     {
-      "id": "s-db465011",
-      "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
-      "source": "ScienceDaily",
-      "summary": "Researchers have demonstrated that boosting quantum signals halfway through their journey makes transmission significantly more successful without reducing signal quality. The breakthrough could help overcome one of the biggest barriers to building a fast, long-distance quantum i",
-      "date": "2026-12-29T06:13:07.000Z",
+      "id": "s-fc3c0482",
+      "title": "A wireless eye implant is helping people with macular degeneration read again",
+      "url": "https://www.optimistdaily.com/2026/12/a-wireless-eye-implant-is-helping-people-with-macular-degeneration-read-again-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
+      "date": "2026-12-29T00:00:18.000Z",
       "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/iot-telecommunication-technology-global-connections.webp",
-      "firstSeenAt": "2026-12-29T22:53:46.981Z",
+      "region": "Europe",
+      "location": {
+        "name": "France",
+        "lat": 46.23,
+        "lon": 2.21
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/12-2.png",
+      "firstSeenAt": "2026-12-29T14:03:15.838Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-96bc855e",
+      "title": "Giant sequoia clones from 3,000-year-old trees are taking root in Detroit",
+      "url": "https://www.optimistdaily.com/2026/12/giant-sequoia-clones-from-3000-year-old-trees-are-taking-root-in-detroit-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
+      "date": "2026-12-29T00:00:19.000Z",
+      "category": "Wildlife",
+      "region": "Americas",
+      "location": {
+        "name": "California, USA",
+        "lat": 36.78,
+        "lon": -119.42
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/11-3.png",
+      "firstSeenAt": "2026-12-29T14:03:15.838Z",
       "isNew": false,
       "score": 89
     },
     {
-      "id": "s-d4d5eded",
-      "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
-      "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
-      "source": "Good News Network",
-      "summary": "Two Philippine coast guard members have been recognized for \"exceptional bravery, leadership and determination\" in leading the evacuation response from a ferry they were stationed on which went down after nightfall. Encountering technical problems just after midnight, the MV Tris",
-      "date": "2026-12-29T12:30:13.000Z",
-      "category": "Community",
+      "id": "s-258295e0",
+      "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+      "source": "ScienceDaily",
+      "summary": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
+      "date": "2026-12-29T09:46:34.000Z",
+      "category": "Health",
       "region": "Global",
       "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-IMO-retrieved-from-Flickr-CC-2.0.jpg",
+      "image": "https://www.sciencedaily.com/images/1920/breast-cancer-study-baseline-to-progression.webp",
+      "firstSeenAt": "2026-12-29T22:53:46.981Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-613049ea",
+      "title": "Researchers build a hemp plastic that rivals PET",
+      "url": "https://www.optimistdaily.com/2026/12/researchers-build-a-hemp-plastic-that-rivals-pet-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
+      "date": "2026-12-29T00:00:04.000Z",
+      "category": "Climate",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.optimistdaily.com/wp-content/uploads/9-10.png",
       "firstSeenAt": "2026-12-29T14:03:15.838Z",
       "isNew": false,
-      "score": 91
+      "score": 86
+    },
+    {
+      "id": "s-d3411002",
+      "title": "Wet coffee waste becomes coal-grade fuel in under two minutes",
+      "url": "https://www.optimistdaily.com/2026/12/wet-coffee-waste-becomes-coal-grade-fuel-in-under-two-minutes-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
+      "date": "2026-12-29T00:00:06.000Z",
+      "category": "Science",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "South Korea",
+        "lat": 36.5,
+        "lon": 127.8
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/10-10.png",
+      "firstSeenAt": "2026-12-29T14:03:15.838Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-d17f8b6f",
+      "title": "Cancer-fighting bacteria: how engineered microbes could \"eat\" tumors from the inside out",
+      "url": "https://www.optimistdaily.com/2026/12/cancer-fighting-bacteria-how-engineered-microbes-could-eat-tumors-from-the-inside-out-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
+      "date": "2026-12-29T00:00:01.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.optimistdaily.com/wp-content/uploads/8-9.png",
+      "firstSeenAt": "2026-12-29T14:03:15.838Z",
+      "isNew": false,
+      "score": 86
     },
     {
       "id": "s-1614abfe",
@@ -649,6 +721,21 @@
       "score": 87
     },
     {
+      "id": "s-c2eaf177",
+      "title": "How just 20 minutes of meditation could help you make fewer mistakes",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+      "source": "ScienceDaily",
+      "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
+      "date": "2026-12-28T17:07:57.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/senior-woman-outdoors-meditation.webp",
+      "firstSeenAt": "2026-12-29T01:18:46.362Z",
+      "isNew": false,
+      "score": 83
+    },
+    {
       "id": "s-69794fab",
       "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
       "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
@@ -668,78 +755,6 @@
       "score": 82
     },
     {
-      "id": "s-fc3c0482",
-      "title": "A wireless eye implant is helping people with macular degeneration read again",
-      "url": "https://www.optimistdaily.com/2026/12/a-wireless-eye-implant-is-helping-people-with-macular-degeneration-read-again-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:18.000Z",
-      "category": "Science",
-      "region": "Europe",
-      "location": {
-        "name": "France",
-        "lat": 46.23,
-        "lon": 2.21
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/12-2.png",
-      "firstSeenAt": "2026-12-29T14:03:15.838Z",
-      "isNew": false,
-      "score": 89
-    },
-    {
-      "id": "s-96bc855e",
-      "title": "Giant sequoia clones from 3,000-year-old trees are taking root in Detroit",
-      "url": "https://www.optimistdaily.com/2026/12/giant-sequoia-clones-from-3000-year-old-trees-are-taking-root-in-detroit-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:19.000Z",
-      "category": "Wildlife",
-      "region": "Americas",
-      "location": {
-        "name": "California, USA",
-        "lat": 36.78,
-        "lon": -119.42
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/11-3.png",
-      "firstSeenAt": "2026-12-29T14:03:15.838Z",
-      "isNew": false,
-      "score": 92
-    },
-    {
-      "id": "s-c2eaf177",
-      "title": "How just 20 minutes of meditation could help you make fewer mistakes",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
-      "source": "ScienceDaily",
-      "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
-      "date": "2026-12-28T17:07:57.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/senior-woman-outdoors-meditation.webp",
-      "firstSeenAt": "2026-12-29T01:18:46.362Z",
-      "isNew": false,
-      "score": 83
-    },
-    {
-      "id": "s-d3411002",
-      "title": "Wet coffee waste becomes coal-grade fuel in under two minutes",
-      "url": "https://www.optimistdaily.com/2026/12/wet-coffee-waste-becomes-coal-grade-fuel-in-under-two-minutes-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:06.000Z",
-      "category": "Science",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "South Korea",
-        "lat": 36.5,
-        "lon": 127.8
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/10-10.png",
-      "firstSeenAt": "2026-12-29T14:03:15.838Z",
-      "isNew": false,
-      "score": 89
-    },
-    {
       "id": "s-4dfd41c7",
       "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
       "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
@@ -753,6 +768,21 @@
       "firstSeenAt": "2026-12-29T01:18:46.362Z",
       "isNew": false,
       "score": 85
+    },
+    {
+      "id": "s-24b22753",
+      "title": "2026 was filled with a whole lot of good news — these were your top stories of the year",
+      "url": "https://www.goodgoodgood.co/articles/top-good-news-stories-2026",
+      "source": "Good Good Good",
+      "summary": "From the planet to animals, and neighbors doing good — these were your favorite good news stories from 2026.",
+      "date": "2026-12-28T15:44:00.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": null,
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6ad666a6461776beb178f0d0_6abd690652f71d0bb969fbd6_san-antonio-wildlife-crossing-phil-hardberger-park.jpeg",
+      "firstSeenAt": "2026-12-31T03:57:49.650Z",
+      "isNew": true,
+      "score": 80
     },
     {
       "id": "s-8d633bdd",
@@ -770,38 +800,19 @@
       "score": 89
     },
     {
-      "id": "s-d26cb113",
-      "title": "A common eye health supplement could supercharge cancer treatments",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
-      "source": "ScienceDaily",
-      "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
-      "date": "2026-12-28T10:42:26.000Z",
-      "category": "Health",
+      "id": "s-d4d5eded",
+      "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
+      "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+      "source": "Good News Network",
+      "summary": "Two Philippine coast guard members have been recognized for \"exceptional bravery, leadership and determination\" in leading the evacuation response from a ferry they were stationed on which went down after nightfall. Encountering technical problems just after midnight, the MV Tris",
+      "date": "2026-12-29T12:30:13.000Z",
+      "category": "Community",
       "region": "Global",
       "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/cell-explosion-cancer-destruction.webp",
-      "firstSeenAt": "2026-12-29T01:18:46.362Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-IMO-retrieved-from-Flickr-CC-2.0.jpg",
+      "firstSeenAt": "2026-12-29T14:03:15.838Z",
       "isNew": false,
-      "score": 83
-    },
-    {
-      "id": "s-4331b125",
-      "title": "99-Year-Old WWII Navy Veteran Becomes UCF's Oldest Graduate",
-      "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
-      "source": "Good News Network",
-      "summary": "With a new year on the way, many need a reminder that it's never too late to chase a dream. Ed Cerni, 99, just a fulfilled a goal decades in the making, becoming the oldest graduate in the University of Central Florida's history. His route to a diploma was anything but convention",
-      "date": "2026-12-28T13:21:11.000Z",
-      "category": "Science",
-      "region": "Americas",
-      "location": {
-        "name": "Florida, USA",
-        "lat": 28.57,
-        "lon": -80.65
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-25.jpg",
-      "firstSeenAt": "2026-12-28T14:55:30.096Z",
-      "isNew": false,
-      "score": 82
+      "score": 91
     },
     {
       "id": "s-b4dbaf93",
@@ -823,21 +834,6 @@
       "score": 82
     },
     {
-      "id": "s-d17f8b6f",
-      "title": "Cancer-fighting bacteria: how engineered microbes could \"eat\" tumors from the inside out",
-      "url": "https://www.optimistdaily.com/2026/12/cancer-fighting-bacteria-how-engineered-microbes-could-eat-tumors-from-the-inside-out-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:01.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.optimistdaily.com/wp-content/uploads/8-9.png",
-      "firstSeenAt": "2026-12-29T14:03:15.838Z",
-      "isNew": false,
-      "score": 89
-    },
-    {
       "id": "s-7aff4c39",
       "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
       "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
@@ -853,19 +849,19 @@
       "score": 83
     },
     {
-      "id": "s-613049ea",
-      "title": "Researchers build a hemp plastic that rivals PET",
-      "url": "https://www.optimistdaily.com/2026/12/researchers-build-a-hemp-plastic-that-rivals-pet-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:04.000Z",
-      "category": "Climate",
+      "id": "s-d26cb113",
+      "title": "A common eye health supplement could supercharge cancer treatments",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+      "source": "ScienceDaily",
+      "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
+      "date": "2026-12-28T10:42:26.000Z",
+      "category": "Health",
       "region": "Global",
       "location": null,
-      "image": "https://www.optimistdaily.com/wp-content/uploads/9-10.png",
-      "firstSeenAt": "2026-12-29T14:03:15.838Z",
+      "image": "https://www.sciencedaily.com/images/1920/cell-explosion-cancer-destruction.webp",
+      "firstSeenAt": "2026-12-29T01:18:46.362Z",
       "isNew": false,
-      "score": 89
+      "score": 83
     },
     {
       "id": "s-b03cddb8",
