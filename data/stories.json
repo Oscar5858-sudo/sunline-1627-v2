@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31T03:57:49.650Z",
+  "updated": "2026-12-31T13:33:04.661Z",
   "bounty": "https://poidh.xyz/base/bounty/1627",
   "stats": {
     "fetched": 265,
     "verified": 48,
     "rejected": 56,
-    "newCount": 12,
-    "locatedCount": 25,
+    "newCount": 11,
+    "locatedCount": 26,
     "imageCount": 48,
     "sourcesActive": [
       "Good News Network",
@@ -19,21 +19,21 @@
       "ESA Space"
     ],
     "regionCounts": {
-      "Americas": 6,
-      "Europe": 8,
+      "Americas": 11,
+      "Europe": 6,
       "Africa": 2,
       "Asia-Pacific": 4,
-      "Global": 28
+      "Global": 25
     },
     "categoryCounts": {
+      "Health": 8,
+      "Community": 16,
       "Space": 7,
       "Wildlife": 4,
+      "Culture": 5,
+      "Climate": 1,
       "Tech": 1,
-      "Health": 9,
-      "Community": 13,
-      "Science": 9,
-      "Culture": 4,
-      "Climate": 1
+      "Science": 6
     }
   },
   "rejectedSample": [
@@ -120,6 +120,135 @@
   ],
   "stories": [
     {
+      "id": "s-3984a4cc",
+      "title": "From past-due to forgiven: inside North Carolina’s massive medical debt reset",
+      "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
+      "date": "2026-12-31T00:00:54.000Z",
+      "category": "Health",
+      "region": "Americas",
+      "location": {
+        "name": "North Carolina, USA",
+        "lat": 35.76,
+        "lon": -79.02
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/11-5.png",
+      "firstSeenAt": "2026-12-31T13:33:04.661Z",
+      "isNew": true,
+      "score": 86
+    },
+    {
+      "id": "s-2ed6fb55",
+      "title": "The Year in Cheer",
+      "url": "https://reasonstobecheerful.world/year-in-cheer-2026/",
+      "source": "Reasons to be Cheerful",
+      "summary": "Happy New Year! At the end of each year, we look back at the many surprising, impressive, weird and wonderful ways the world has gotten better. So here it is, our epic list — may it bring you cheer, inspiration and hope for the year to come. Note: Some of",
+      "date": "2026-12-31T08:00:58.000Z",
+      "category": "Community",
+      "region": "Europe",
+      "location": {
+        "name": "Australia",
+        "lat": -25.27,
+        "lon": 133.77
+      },
+      "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/01/shutterstock_752539543-scaled.jpg",
+      "firstSeenAt": "2026-12-31T13:33:04.661Z",
+      "isNew": true,
+      "score": 84
+    },
+    {
+      "id": "s-34babaa6",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "source": "NASA",
+      "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a br",
+      "date": "2026-12-31T05:05:00.000Z",
+      "category": "Space",
+      "region": "Americas",
+      "location": {
+        "name": "Washington, USA (NASA)",
+        "lat": 38.88,
+        "lon": -77.02
+      },
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
+      "firstSeenAt": "2026-12-31T13:33:04.661Z",
+      "isNew": true,
+      "score": 90
+    },
+    {
+      "id": "s-2767e26e",
+      "title": "Scotland becomes first UK nation to mandate swift bricks in all new homes",
+      "url": "https://www.optimistdaily.com/2026/12/scotland-becomes-first-uk-nation-to-mandate-swift-bricks-in-all-new-homes-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
+      "date": "2026-12-31T00:00:48.000Z",
+      "category": "Community",
+      "region": "Americas",
+      "location": {
+        "name": "Scotland, UK",
+        "lat": 56.49,
+        "lon": -4.2
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/12-4.png",
+      "firstSeenAt": "2026-12-31T13:33:04.661Z",
+      "isNew": true,
+      "score": 89
+    },
+    {
+      "id": "s-08259fff",
+      "title": "Period tax scrapped in Pakistan: what the ruling means for women",
+      "url": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
+      "date": "2026-12-31T00:00:43.000Z",
+      "category": "Community",
+      "region": "Americas",
+      "location": {
+        "name": "Pakistan",
+        "lat": 30.38,
+        "lon": 69.35
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/10-12.png",
+      "firstSeenAt": "2026-12-31T13:33:04.661Z",
+      "isNew": true,
+      "score": 86
+    },
+    {
+      "id": "s-2c1894c1",
+      "title": "Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman's Beloved Dog Home",
+      "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+      "source": "Good News Network",
+      "summary": "A woman's lost dog in the Adirondacks captured the hearts of his rescuers after a 3-week goose chase that saw him play homewrecker among a family of coyotes. Tucker just has that about him: one look into the gentle eyes of this border collie-black Lab mix is all it takes—whether ",
+      "date": "2026-12-31T12:30:33.000Z",
+      "category": "Wildlife",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Tammy-Larabee-supplied-to-Spectrum-News.jpg",
+      "firstSeenAt": "2026-12-31T13:33:04.661Z",
+      "isNew": true,
+      "score": 85
+    },
+    {
+      "id": "s-ac9e5750",
+      "title": "The Year People Showed Up: 10 Stories of Kindness From 2026",
+      "url": "https://www.goodnewsnetwork.org/kindness-stories-2026-year-people-showed-up/",
+      "source": "Good News Network",
+      "summary": "In 2026, people showed up for others in a packed convention center, on a snowy highway and outside prison gates. These 10 kindness stories, among the year’s most popular on Good News Network, show ordinary helpers and famous givers making life better for others. Thousands of Volu",
+      "date": "2026-12-31T11:30:11.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": {
+        "name": "United States",
+        "lat": 39.83,
+        "lon": -98.58
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Credit-Dulce-Panebra-Pexels-.jpg",
+      "firstSeenAt": "2026-12-31T13:33:04.661Z",
+      "isNew": true,
+      "score": 88
+    },
+    {
       "id": "s-7f54bf69",
       "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
       "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
@@ -135,8 +264,57 @@
       },
       "image": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
       "firstSeenAt": "2026-12-30T23:00:04.507Z",
-      "isNew": true,
+      "isNew": false,
       "score": 87
+    },
+    {
+      "id": "s-aa265785",
+      "title": "Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti",
+      "url": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
+      "source": "Good Good Good",
+      "summary": "AutismCertified, a new online directory, was created by the parent of an autistic child to help other families navigate the world.",
+      "date": "2026-12-30T22:46:00.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b3588bc60cc5825c27e809f_6b3588bb42f6f301380651ba_new-years-eve-autism-certified-featured.webp",
+      "firstSeenAt": "2026-12-30T23:00:04.507Z",
+      "isNew": false,
+      "score": 87
+    },
+    {
+      "id": "s-3eaf01de",
+      "title": "Baltimore reimagines what 911 can do, with $400 million to back it up",
+      "url": "https://www.optimistdaily.com/2026/12/baltimore-reimagines-what-911-can-do-with-400-million-to-back-it-up-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
+      "date": "2026-12-31T00:00:34.000Z",
+      "category": "Community",
+      "region": "Americas",
+      "location": {
+        "name": "United States",
+        "lat": 39.83,
+        "lon": -98.58
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/9-12.png",
+      "firstSeenAt": "2026-12-31T13:33:04.661Z",
+      "isNew": true,
+      "score": 86
+    },
+    {
+      "id": "s-28b50eaf",
+      "title": "Good News in History, December 31",
+      "url": "https://www.goodnewsnetwork.org/events061231/",
+      "source": "Good News Network",
+      "summary": "32 years ago today, a strange thing occurred, that isn't exactly good news, but certainly will make a person think \"huh.\" On Kiribati, the island nation in the South Pacific, December 31st, 1994, was skipped altogether as part of a reorganization of the oceanic islands according ",
+      "date": "2026-12-31T08:00:00.000Z",
+      "category": "Culture",
+      "region": "Asia-Pacific",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/12/Time-Zones-of-the-World.jpg",
+      "firstSeenAt": "2026-12-31T13:33:04.661Z",
+      "isNew": true,
+      "score": 85
     },
     {
       "id": "s-e8f33087",
@@ -154,8 +332,27 @@
       },
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490",
       "firstSeenAt": "2026-12-30T23:00:04.507Z",
-      "isNew": true,
+      "isNew": false,
       "score": 87
+    },
+    {
+      "id": "s-022db527",
+      "title": "Climate attribution science just changed the rules for fossil fuel lawsuits",
+      "url": "https://www.optimistdaily.com/2026/12/climate-attribution-science-just-changed-the-rules-for-fossil-fuel-lawsuits-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
+      "date": "2026-12-31T00:00:18.000Z",
+      "category": "Climate",
+      "region": "Americas",
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/8-11.png",
+      "firstSeenAt": "2026-12-31T13:33:04.661Z",
+      "isNew": true,
+      "score": 89
     },
     {
       "id": "s-744073f4",
@@ -169,7 +366,7 @@
       "location": null,
       "image": "https://www.sciencedaily.com/images/1920/human-brain-neuron-activity.webp",
       "firstSeenAt": "2026-12-30T23:00:04.507Z",
-      "isNew": true,
+      "isNew": false,
       "score": 86
     },
     {
@@ -184,23 +381,8 @@
       "location": null,
       "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-%C2%A9-SNAPePhoto-released-via-sbp.jpg",
       "firstSeenAt": "2026-12-30T23:00:04.507Z",
-      "isNew": true,
+      "isNew": false,
       "score": 88
-    },
-    {
-      "id": "s-aa265785",
-      "title": "Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti",
-      "url": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
-      "source": "Good Good Good",
-      "summary": "AutismCertified, a new online directory, was created by the parent of an autistic child to help other families navigate the world.",
-      "date": "2026-12-30T22:46:00.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b3588bc60cc5825c27e809f_6b3588bb42f6f301380651ba_new-years-eve-autism-certified-featured.webp",
-      "firstSeenAt": "2026-12-30T23:00:04.507Z",
-      "isNew": true,
-      "score": 87
     },
     {
       "id": "s-7331437d",
@@ -214,7 +396,7 @@
       "location": null,
       "image": "https://www.sciencedaily.com/images/1920/mars-surface-hypolith-inset.webp",
       "firstSeenAt": "2026-12-30T23:00:04.507Z",
-      "isNew": true,
+      "isNew": false,
       "score": 86
     },
     {
@@ -233,23 +415,27 @@
       },
       "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Mark-Allison-on-Day-24-courtesy-of-Mark-Allison.jpeg",
       "firstSeenAt": "2026-12-30T23:00:04.507Z",
-      "isNew": true,
+      "isNew": false,
       "score": 88
     },
     {
-      "id": "s-16c41363",
-      "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
-      "source": "ScienceDaily",
-      "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection m",
-      "date": "2026-12-30T15:20:12.000Z",
-      "category": "Science",
+      "id": "s-74da19d9",
+      "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+      "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+      "source": "Good News Network",
+      "summary": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country's northwest since the 90s. The medium-sized wild cat is also the first predator brought back under the country's ReWild Arabia program which seeks to restore he",
+      "date": "2026-12-30T16:30:14.000Z",
+      "category": "Wildlife",
       "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/mapping-the-energy-landscape.webp",
+      "location": {
+        "name": "Saudi Arabia",
+        "lat": 23.89,
+        "lon": 45.08
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg",
       "firstSeenAt": "2026-12-30T23:00:04.507Z",
-      "isNew": true,
-      "score": 86
+      "isNew": false,
+      "score": 94
     },
     {
       "id": "s-74ff81f0",
@@ -267,53 +453,8 @@
       },
       "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg",
       "firstSeenAt": "2026-12-30T23:00:04.507Z",
-      "isNew": true,
-      "score": 88
-    },
-    {
-      "id": "s-ff56e01d",
-      "title": "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
-      "url": "https://www.optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
-      "date": "2026-12-30T00:00:53.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.optimistdaily.com/wp-content/uploads/12-3.png",
-      "firstSeenAt": "2026-12-30T13:15:06.781Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-1d1ccbd4",
-      "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
-      "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
-      "source": "Good News Network",
-      "summary": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that's collected more than 5 tons of groceries for people in need. Known as the Magic Potty, the attraction is celebrating its 10th season in December 2026, having grown from a",
-      "date": "2026-12-30T12:30:15.000Z",
-      "category": "Space",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/retrieved-from-Magic-Potty-Official-Website.jpg",
-      "firstSeenAt": "2026-12-30T13:15:06.781Z",
       "isNew": false,
       "score": 88
-    },
-    {
-      "id": "s-9fdfa66d",
-      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
-      "source": "ScienceDaily",
-      "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like",
-      "date": "2026-12-30T13:40:21.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/vibrant-strawberry-plants-in-outdoor-field.webp",
-      "firstSeenAt": "2026-12-30T23:00:04.507Z",
-      "isNew": true,
-      "score": 86
     },
     {
       "id": "s-bc5f509e",
@@ -335,42 +476,34 @@
       "score": 90
     },
     {
-      "id": "s-74da19d9",
-      "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
-      "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
-      "source": "Good News Network",
-      "summary": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country's northwest since the 90s. The medium-sized wild cat is also the first predator brought back under the country's ReWild Arabia program which seeks to restore he",
-      "date": "2026-12-30T16:30:14.000Z",
-      "category": "Wildlife",
+      "id": "s-16c41363",
+      "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+      "source": "ScienceDaily",
+      "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection m",
+      "date": "2026-12-30T15:20:12.000Z",
+      "category": "Science",
       "region": "Global",
-      "location": {
-        "name": "Saudi Arabia",
-        "lat": 23.89,
-        "lon": 45.08
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/mapping-the-energy-landscape.webp",
       "firstSeenAt": "2026-12-30T23:00:04.507Z",
-      "isNew": true,
-      "score": 94
-    },
-    {
-      "id": "s-6e63e756",
-      "title": "Meet the Bioloon: the biodegradable balloon aiming for shelves by 2028",
-      "url": "https://www.optimistdaily.com/2026/12/meet-the-bioloon-the-biodegradable-balloon-aiming-for-shelves-by-2028-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
-      "date": "2026-12-30T00:00:29.000Z",
-      "category": "Community",
-      "region": "Europe",
-      "location": {
-        "name": "London, UK",
-        "lat": 51.51,
-        "lon": -0.13
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/9-11.png",
-      "firstSeenAt": "2026-12-30T13:15:06.781Z",
       "isNew": false,
       "score": 86
+    },
+    {
+      "id": "s-1d1ccbd4",
+      "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+      "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+      "source": "Good News Network",
+      "summary": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that's collected more than 5 tons of groceries for people in need. Known as the Magic Potty, the attraction is celebrating its 10th season in December 2026, having grown from a",
+      "date": "2026-12-30T12:30:15.000Z",
+      "category": "Space",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/retrieved-from-Magic-Potty-Official-Website.jpg",
+      "firstSeenAt": "2026-12-30T13:15:06.781Z",
+      "isNew": false,
+      "score": 88
     },
     {
       "id": "s-5639bbd0",
@@ -392,23 +525,19 @@
       "score": 86
     },
     {
-      "id": "s-2defd549",
-      "title": "Good News in History, December 30",
-      "url": "https://www.goodnewsnetwork.org/events061230/",
-      "source": "Good News Network",
-      "summary": "161 years ago today, author and poet Rudyard Kipling, was born. Beloved for his children’s stories, he wrote The Jungle Book at age 29 after settling in Vermont. 8 years later he became the world’s youngest Nobel Prize laureate for literature. Born to British parents in India, hi",
-      "date": "2026-12-30T08:00:00.000Z",
-      "category": "Culture",
-      "region": "Europe",
-      "location": {
-        "name": "India",
-        "lat": 20.59,
-        "lon": 78.96
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/12/Rudyard_Kipling_portrait.jpg",
-      "firstSeenAt": "2026-12-30T13:15:06.781Z",
+      "id": "s-9fdfa66d",
+      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+      "source": "ScienceDaily",
+      "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like",
+      "date": "2026-12-30T13:40:21.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/vibrant-strawberry-plants-in-outdoor-field.webp",
+      "firstSeenAt": "2026-12-30T23:00:04.507Z",
       "isNew": false,
-      "score": 85
+      "score": 86
     },
     {
       "id": "s-d7fcfb9d",
@@ -449,6 +578,55 @@
       "score": 86
     },
     {
+      "id": "s-38f56d23",
+      "title": "The reality of living with OCD, and why we should talk about it more",
+      "url": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
+      "source": "Good Good Good",
+      "summary": "Author Meghan Cook was diagnosed with Checking and Harm OCD at age 21 and has lived with the daily realities of the disorder for over a decade.",
+      "date": "2026-12-29T20:41:00.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": null,
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b341a9561df785cc98539b3_6b341a94351191bbb37540ef_obsessive-compulsive-disorder-finding-relief-intrusive-thoughts-featured.webp",
+      "firstSeenAt": "2026-12-29T22:53:46.981Z",
+      "isNew": false,
+      "score": 87
+    },
+    {
+      "id": "s-f82c85ef",
+      "title": "Over 120K people have spread joy through the world’s largest happiness project",
+      "url": "https://www.goodgoodgood.co/articles/big-joy-project-citizen-science-project",
+      "source": "Good Good Good",
+      "summary": "Since 2021, the Big JOY Project has encouraged people to find joy and happiness in their day through 7-minute spurts",
+      "date": "2026-12-29T20:21:00.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": null,
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b34158b351191bbb374756f_6b34158ad3b0f52383bbf3d5_big-joy-project-citizen-science-project-featured.webp",
+      "firstSeenAt": "2026-12-29T22:53:46.981Z",
+      "isNew": false,
+      "score": 83
+    },
+    {
+      "id": "s-2defd549",
+      "title": "Good News in History, December 30",
+      "url": "https://www.goodnewsnetwork.org/events061230/",
+      "source": "Good News Network",
+      "summary": "161 years ago today, author and poet Rudyard Kipling, was born. Beloved for his children’s stories, he wrote The Jungle Book at age 29 after settling in Vermont. 8 years later he became the world’s youngest Nobel Prize laureate for literature. Born to British parents in India, hi",
+      "date": "2026-12-30T08:00:00.000Z",
+      "category": "Culture",
+      "region": "Europe",
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/12/Rudyard_Kipling_portrait.jpg",
+      "firstSeenAt": "2026-12-30T13:15:06.781Z",
+      "isNew": false,
+      "score": 85
+    },
+    {
       "id": "s-0e3c0fe9",
       "title": "The “impossible” LED breakthrough that could change everything",
       "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
@@ -468,21 +646,6 @@
       "score": 89
     },
     {
-      "id": "s-f82c85ef",
-      "title": "Over 120K people have spread joy through the world’s largest happiness project",
-      "url": "https://www.goodgoodgood.co/articles/big-joy-project-citizen-science-project",
-      "source": "Good Good Good",
-      "summary": "Since 2021, the Big JOY Project has encouraged people to find joy and happiness in their day through 7-minute spurts",
-      "date": "2026-12-29T20:21:00.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b34158b351191bbb374756f_6b34158ad3b0f52383bbf3d5_big-joy-project-citizen-science-project-featured.webp",
-      "firstSeenAt": "2026-12-29T22:53:46.981Z",
-      "isNew": false,
-      "score": 83
-    },
-    {
       "id": "s-3ff9c1c5",
       "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
       "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
@@ -496,89 +659,6 @@
       "firstSeenAt": "2026-12-29T22:53:46.981Z",
       "isNew": false,
       "score": 86
-    },
-    {
-      "id": "s-38f56d23",
-      "title": "The reality of living with OCD, and why we should talk about it more",
-      "url": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
-      "source": "Good Good Good",
-      "summary": "Author Meghan Cook was diagnosed with Checking and Harm OCD at age 21 and has lived with the daily realities of the disorder for over a decade.",
-      "date": "2026-12-29T20:41:00.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b341a9561df785cc98539b3_6b341a94351191bbb37540ef_obsessive-compulsive-disorder-finding-relief-intrusive-thoughts-featured.webp",
-      "firstSeenAt": "2026-12-29T22:53:46.981Z",
-      "isNew": false,
-      "score": 87
-    },
-    {
-      "id": "s-10847faa",
-      "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
-      "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
-      "source": "Good News Network",
-      "summary": "San Francisco Giants outfielder Jung Hoo Lee had 149 hits last season and each one meant a lot more than a trip around the diamond. After making good on his promise of one donation for each of his runs, plus an additional gift on top, a South Korean rehabilitation center helping ",
-      "date": "2026-12-29T19:00:55.000Z",
-      "category": "Community",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "South Korea",
-        "lat": 36.5,
-        "lon": 127.8
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lee-Jeong-Hoo-Credit-Trainholic-CC-BY-SA-3.0-.jpeg",
-      "firstSeenAt": "2026-12-29T22:53:46.981Z",
-      "isNew": false,
-      "score": 85
-    },
-    {
-      "id": "s-c5557adf",
-      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
-      "source": "ScienceDaily",
-      "summary": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with oth",
-      "date": "2026-12-29T15:02:37.000Z",
-      "category": "Wildlife",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/velociraptor-mongoliensis.webp",
-      "firstSeenAt": "2026-12-29T22:53:46.981Z",
-      "isNew": false,
-      "score": 89
-    },
-    {
-      "id": "s-db465011",
-      "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
-      "source": "ScienceDaily",
-      "summary": "Researchers have demonstrated that boosting quantum signals halfway through their journey makes transmission significantly more successful without reducing signal quality. The breakthrough could help overcome one of the biggest barriers to building a fast, long-distance quantum i",
-      "date": "2026-12-29T06:13:07.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/iot-telecommunication-technology-global-connections.webp",
-      "firstSeenAt": "2026-12-29T22:53:46.981Z",
-      "isNew": false,
-      "score": 89
-    },
-    {
-      "id": "s-77294fd0",
-      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-      "source": "NASA",
-      "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a ",
-      "date": "2026-12-29T05:05:00.000Z",
-      "category": "Space",
-      "region": "Global",
-      "location": {
-        "name": "Washington, USA (NASA)",
-        "lat": 38.88,
-        "lon": -77.02
-      },
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&h=925&fit=clip",
-      "firstSeenAt": "2026-12-29T14:03:15.838Z",
-      "isNew": false,
-      "score": 90
     },
     {
       "id": "s-73c8038c",
@@ -600,104 +680,66 @@
       "score": 88
     },
     {
-      "id": "s-fc3c0482",
-      "title": "A wireless eye implant is helping people with macular degeneration read again",
-      "url": "https://www.optimistdaily.com/2026/12/a-wireless-eye-implant-is-helping-people-with-macular-degeneration-read-again-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:18.000Z",
-      "category": "Science",
-      "region": "Europe",
-      "location": {
-        "name": "France",
-        "lat": 46.23,
-        "lon": 2.21
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/12-2.png",
-      "firstSeenAt": "2026-12-29T14:03:15.838Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-96bc855e",
-      "title": "Giant sequoia clones from 3,000-year-old trees are taking root in Detroit",
-      "url": "https://www.optimistdaily.com/2026/12/giant-sequoia-clones-from-3000-year-old-trees-are-taking-root-in-detroit-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:19.000Z",
+      "id": "s-c5557adf",
+      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+      "source": "ScienceDaily",
+      "summary": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with oth",
+      "date": "2026-12-29T15:02:37.000Z",
       "category": "Wildlife",
-      "region": "Americas",
-      "location": {
-        "name": "California, USA",
-        "lat": 36.78,
-        "lon": -119.42
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/11-3.png",
-      "firstSeenAt": "2026-12-29T14:03:15.838Z",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/velociraptor-mongoliensis.webp",
+      "firstSeenAt": "2026-12-29T22:53:46.981Z",
       "isNew": false,
       "score": 89
     },
     {
-      "id": "s-258295e0",
-      "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
-      "source": "ScienceDaily",
-      "summary": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
-      "date": "2026-12-29T09:46:34.000Z",
-      "category": "Health",
+      "id": "s-d4d5eded",
+      "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
+      "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+      "source": "Good News Network",
+      "summary": "Two Philippine coast guard members have been recognized for \"exceptional bravery, leadership and determination\" in leading the evacuation response from a ferry they were stationed on which went down after nightfall. Encountering technical problems just after midnight, the MV Tris",
+      "date": "2026-12-29T12:30:13.000Z",
+      "category": "Community",
       "region": "Global",
       "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/breast-cancer-study-baseline-to-progression.webp",
-      "firstSeenAt": "2026-12-29T22:53:46.981Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-613049ea",
-      "title": "Researchers build a hemp plastic that rivals PET",
-      "url": "https://www.optimistdaily.com/2026/12/researchers-build-a-hemp-plastic-that-rivals-pet-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:04.000Z",
-      "category": "Climate",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.optimistdaily.com/wp-content/uploads/9-10.png",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-IMO-retrieved-from-Flickr-CC-2.0.jpg",
       "firstSeenAt": "2026-12-29T14:03:15.838Z",
       "isNew": false,
-      "score": 86
+      "score": 88
     },
     {
-      "id": "s-d3411002",
-      "title": "Wet coffee waste becomes coal-grade fuel in under two minutes",
-      "url": "https://www.optimistdaily.com/2026/12/wet-coffee-waste-becomes-coal-grade-fuel-in-under-two-minutes-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:06.000Z",
-      "category": "Science",
+      "id": "s-10847faa",
+      "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
+      "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+      "source": "Good News Network",
+      "summary": "San Francisco Giants outfielder Jung Hoo Lee had 149 hits last season and each one meant a lot more than a trip around the diamond. After making good on his promise of one donation for each of his runs, plus an additional gift on top, a South Korean rehabilitation center helping ",
+      "date": "2026-12-29T19:00:55.000Z",
+      "category": "Community",
       "region": "Asia-Pacific",
       "location": {
         "name": "South Korea",
         "lat": 36.5,
         "lon": 127.8
       },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/10-10.png",
-      "firstSeenAt": "2026-12-29T14:03:15.838Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lee-Jeong-Hoo-Credit-Trainholic-CC-BY-SA-3.0-.jpeg",
+      "firstSeenAt": "2026-12-29T22:53:46.981Z",
       "isNew": false,
-      "score": 86
+      "score": 85
     },
     {
-      "id": "s-d17f8b6f",
-      "title": "Cancer-fighting bacteria: how engineered microbes could \"eat\" tumors from the inside out",
-      "url": "https://www.optimistdaily.com/2026/12/cancer-fighting-bacteria-how-engineered-microbes-could-eat-tumors-from-the-inside-out-2/",
+      "id": "s-ff56e01d",
+      "title": "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
+      "url": "https://www.optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2/",
       "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we'd overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became somet",
-      "date": "2026-12-29T00:00:01.000Z",
-      "category": "Science",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
+      "date": "2026-12-30T00:00:53.000Z",
+      "category": "Health",
       "region": "Global",
       "location": null,
-      "image": "https://www.optimistdaily.com/wp-content/uploads/8-9.png",
-      "firstSeenAt": "2026-12-29T14:03:15.838Z",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/12-3.png",
+      "firstSeenAt": "2026-12-30T13:15:06.781Z",
       "isNew": false,
       "score": 86
     },
@@ -721,19 +763,53 @@
       "score": 87
     },
     {
-      "id": "s-c2eaf177",
-      "title": "How just 20 minutes of meditation could help you make fewer mistakes",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+      "id": "s-258295e0",
+      "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
       "source": "ScienceDaily",
-      "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
-      "date": "2026-12-28T17:07:57.000Z",
+      "summary": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
+      "date": "2026-12-29T09:46:34.000Z",
       "category": "Health",
       "region": "Global",
       "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/senior-woman-outdoors-meditation.webp",
-      "firstSeenAt": "2026-12-29T01:18:46.362Z",
+      "image": "https://www.sciencedaily.com/images/1920/breast-cancer-study-baseline-to-progression.webp",
+      "firstSeenAt": "2026-12-29T22:53:46.981Z",
       "isNew": false,
       "score": 83
+    },
+    {
+      "id": "s-db465011",
+      "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
+      "source": "ScienceDaily",
+      "summary": "Researchers have demonstrated that boosting quantum signals halfway through their journey makes transmission significantly more successful without reducing signal quality. The breakthrough could help overcome one of the biggest barriers to building a fast, long-distance quantum i",
+      "date": "2026-12-29T06:13:07.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/iot-telecommunication-technology-global-connections.webp",
+      "firstSeenAt": "2026-12-29T22:53:46.981Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-6e63e756",
+      "title": "Meet the Bioloon: the biodegradable balloon aiming for shelves by 2028",
+      "url": "https://www.optimistdaily.com/2026/12/meet-the-bioloon-the-biodegradable-balloon-aiming-for-shelves-by-2028-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
+      "date": "2026-12-30T00:00:29.000Z",
+      "category": "Community",
+      "region": "Europe",
+      "location": {
+        "name": "London, UK",
+        "lat": 51.51,
+        "lon": -0.13
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/9-11.png",
+      "firstSeenAt": "2026-12-30T13:15:06.781Z",
+      "isNew": false,
+      "score": 86
     },
     {
       "id": "s-69794fab",
@@ -755,21 +831,6 @@
       "score": 82
     },
     {
-      "id": "s-4dfd41c7",
-      "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
-      "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
-      "source": "Good News Network",
-      "summary": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country's recorded history. Nearly 1 in 3 Americans gave their time to help others, whether at food banks, ",
-      "date": "2026-12-28T16:30:32.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/volunteer-volunteering-credit-unsplash.jpg",
-      "firstSeenAt": "2026-12-29T01:18:46.362Z",
-      "isNew": false,
-      "score": 85
-    },
-    {
       "id": "s-24b22753",
       "title": "2026 was filled with a whole lot of good news — these were your top stories of the year",
       "url": "https://www.goodgoodgood.co/articles/top-good-news-stories-2026",
@@ -781,8 +842,23 @@
       "location": null,
       "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6ad666a6461776beb178f0d0_6abd690652f71d0bb969fbd6_san-antonio-wildlife-crossing-phil-hardberger-park.jpeg",
       "firstSeenAt": "2026-12-31T03:57:49.650Z",
-      "isNew": true,
+      "isNew": false,
       "score": 80
+    },
+    {
+      "id": "s-c2eaf177",
+      "title": "How just 20 minutes of meditation could help you make fewer mistakes",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+      "source": "ScienceDaily",
+      "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
+      "date": "2026-12-28T17:07:57.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/senior-woman-outdoors-meditation.webp",
+      "firstSeenAt": "2026-12-29T01:18:46.362Z",
+      "isNew": false,
+      "score": 83
     },
     {
       "id": "s-8d633bdd",
@@ -800,19 +876,38 @@
       "score": 89
     },
     {
-      "id": "s-d4d5eded",
-      "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
-      "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+      "id": "s-4dfd41c7",
+      "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+      "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
       "source": "Good News Network",
-      "summary": "Two Philippine coast guard members have been recognized for \"exceptional bravery, leadership and determination\" in leading the evacuation response from a ferry they were stationed on which went down after nightfall. Encountering technical problems just after midnight, the MV Tris",
-      "date": "2026-12-29T12:30:13.000Z",
-      "category": "Community",
+      "summary": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country's recorded history. Nearly 1 in 3 Americans gave their time to help others, whether at food banks, ",
+      "date": "2026-12-28T16:30:32.000Z",
+      "category": "Science",
       "region": "Global",
       "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-IMO-retrieved-from-Flickr-CC-2.0.jpg",
-      "firstSeenAt": "2026-12-29T14:03:15.838Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/volunteer-volunteering-credit-unsplash.jpg",
+      "firstSeenAt": "2026-12-29T01:18:46.362Z",
       "isNew": false,
-      "score": 91
+      "score": 85
+    },
+    {
+      "id": "s-4331b125",
+      "title": "99-Year-Old WWII Navy Veteran Becomes UCF's Oldest Graduate",
+      "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+      "source": "Good News Network",
+      "summary": "With a new year on the way, many need a reminder that it's never too late to chase a dream. Ed Cerni, 99, just a fulfilled a goal decades in the making, becoming the oldest graduate in the University of Central Florida's history. His route to a diploma was anything but convention",
+      "date": "2026-12-28T13:21:11.000Z",
+      "category": "Science",
+      "region": "Americas",
+      "location": {
+        "name": "Florida, USA",
+        "lat": 28.57,
+        "lon": -80.65
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-25.jpg",
+      "firstSeenAt": "2026-12-31T13:33:04.661Z",
+      "isNew": true,
+      "score": 82
     },
     {
       "id": "s-b4dbaf93",
@@ -847,97 +942,6 @@
       "firstSeenAt": "2026-12-29T01:18:46.362Z",
       "isNew": false,
       "score": 83
-    },
-    {
-      "id": "s-d26cb113",
-      "title": "A common eye health supplement could supercharge cancer treatments",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
-      "source": "ScienceDaily",
-      "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
-      "date": "2026-12-28T10:42:26.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/cell-explosion-cancer-destruction.webp",
-      "firstSeenAt": "2026-12-29T01:18:46.362Z",
-      "isNew": false,
-      "score": 83
-    },
-    {
-      "id": "s-b03cddb8",
-      "title": "Good News in History, December 28",
-      "url": "https://www.goodnewsnetwork.org/events061228/",
-      "source": "Good News Network",
-      "summary": "Happy Birthday to Denzel Washington who turns 72 today. The acclaimed actor grew up in blue-collar households in Mount Vernon, New York, and Florida, after which he attended university and discovered his talent for acting while working at a summer camp. He went on to win a Tony a",
-      "date": "2026-12-28T08:00:00.000Z",
-      "category": "Science",
-      "region": "Americas",
-      "location": {
-        "name": "New York, USA",
-        "lat": 40.71,
-        "lon": -74.01
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/12/Denzel-Washington-CC-Nathan-Congleton-flickr.jpg",
-      "firstSeenAt": "2026-12-28T14:55:30.096Z",
-      "isNew": false,
-      "score": 82
-    },
-    {
-      "id": "s-ad4b2a0c",
-      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-      "source": "ScienceDaily",
-      "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
-      "date": "2026-12-27T16:03:59.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": {
-        "name": "United States",
-        "lat": 39.83,
-        "lon": -98.58
-      },
-      "image": "https://www.sciencedaily.com/images/1920/high-blood-pressure-monitor.webp",
-      "firstSeenAt": "2026-12-27T21:37:06.124Z",
-      "isNew": false,
-      "score": 86
-    },
-    {
-      "id": "s-32aaec0e",
-      "title": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
-      "url": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
-      "source": "Good News Network",
-      "summary": "Heartwarming photos capture family and friends reuniting for Christmas at airports including UK’s Heathrow. Each created a scene reminiscent of the 2003 holiday classic Love Actually, in which the opening and closing scenes were shot in London's Heathrow. SWNS News captured the t",
-      "date": "2026-12-27T23:04:42.000Z",
-      "category": "Community",
-      "region": "Europe",
-      "location": {
-        "name": "London, UK",
-        "lat": 51.51,
-        "lon": -0.13
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Emotional-scenes-at-Heathrow-airport-friends-family-SWNS.jpeg",
-      "firstSeenAt": "2026-12-28T03:31:20.093Z",
-      "isNew": false,
-      "score": 82
-    },
-    {
-      "id": "s-43c6a5bd",
-      "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
-      "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
-      "source": "Good News Network",
-      "summary": "Emerging from the soil in Northern Greece, archeologists have unveiled a masterful mosaic floor of thousands of tiny pebbles, constructed 2,500-years ago. Covering ​​150 sq.meters, it was discovered in Mieza, inside a royal school that was constructed for Alexander the Great wher",
-      "date": "2026-12-27T16:39:05.000Z",
-      "category": "Community",
-      "region": "Europe",
-      "location": {
-        "name": "United States",
-        "lat": 39.83,
-        "lon": -98.58
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Detail-of-a-nymph-from-mosaic-floor-in-Mieza-copyright-Greek-Ministry-of-Culture.jpg",
-      "firstSeenAt": "2026-12-27T21:37:06.124Z",
-      "isNew": false,
-      "score": 85
     }
   ]
 }
