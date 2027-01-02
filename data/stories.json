@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T22:56:54.741Z",
+  "updated": "2027-01-02T03:46:56.488Z",
   "bounty": "https://poidh.xyz/base/bounty/1627",
   "stats": {
     "fetched": 265,
     "verified": 48,
-    "rejected": 54,
-    "newCount": 6,
-    "locatedCount": 30,
+    "rejected": 55,
+    "newCount": 8,
+    "locatedCount": 29,
     "imageCount": 48,
     "sourcesActive": [
       "Good News Network",
@@ -26,13 +26,13 @@
       "Global": 23
     },
     "categoryCounts": {
-      "Community": 14,
+      "Community": 13,
       "Health": 7,
-      "Wildlife": 6,
-      "Culture": 7,
+      "Wildlife": 7,
       "Space": 8,
-      "Climate": 2,
+      "Culture": 7,
       "Science": 3,
+      "Climate": 2,
       "Tech": 1
     }
   },
@@ -135,6 +135,21 @@
       "score": 83
     },
     {
+      "id": "s-c1f2329d",
+      "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+      "source": "ScienceDaily",
+      "summary": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
+      "date": "2027-01-01T12:53:41.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/human-brain-activity-neuron-close-up.webp",
+      "firstSeenAt": "2027-01-01T22:56:54.741Z",
+      "isNew": true,
+      "score": 92
+    },
+    {
       "id": "s-19ceceed",
       "title": "Why Teens Are Becoming Doulas",
       "url": "https://reasonstobecheerful.world/gen-z-doulas/",
@@ -152,21 +167,6 @@
       "firstSeenAt": "2027-01-01T14:00:20.749Z",
       "isNew": false,
       "score": 91
-    },
-    {
-      "id": "s-c1f2329d",
-      "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
-      "source": "ScienceDaily",
-      "summary": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
-      "date": "2027-01-01T12:53:41.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/human-brain-activity-neuron-close-up.webp",
-      "firstSeenAt": "2027-01-01T22:56:54.741Z",
-      "isNew": true,
-      "score": 92
     },
     {
       "id": "s-4528e513",
@@ -188,38 +188,42 @@
       "score": 91
     },
     {
-      "id": "s-021e21f7",
-      "title": "Middle School's Mini-Sailboat Project 'Mr. Boat-Jangles' Completes 197-day Trip, Lands in England",
-      "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
-      "source": "Good News Network",
-      "summary": "A London family was surprised to find what looked like a miniature boat as they walked along the beach in Cornwall. Examining the deck, they found contact information that put them in touch with a North Carolina middle school called Newport. Its students had built the mini craft,",
-      "date": "2027-01-01T12:00:17.000Z",
-      "category": "Culture",
+      "id": "s-de527cdc",
+      "title": "2027 and Still Counting",
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "source": "NASA",
+      "summary": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+      "date": "2027-01-01T05:00:00.000Z",
+      "category": "Space",
       "region": "Americas",
       "location": {
-        "name": "United Kingdom",
-        "lat": 54,
-        "lon": -2
+        "name": "Washington, USA (NASA)",
+        "lat": 38.88,
+        "lon": -77.02
       },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/credit-Farrelly-family-photo.jpg",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg?w=1440&h=600&fit=clip",
       "firstSeenAt": "2027-01-01T14:00:20.749Z",
       "isNew": false,
-      "score": 88
+      "score": 82
     },
     {
-      "id": "s-ef609215",
-      "title": "Evanescence Raises More Than $500,000 for Charity with its 2026 Tour",
-      "url": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
-      "source": "Good News Network",
-      "summary": "Evanescence and its fans raised more than $500,000 on tour in 2026, with a donation from every concert ticket going to people dealing with serious illness and humanitarian emergencies. The Grammy-winning rock band, led by singer Amy Lee, announced the total and thanked its fans o",
-      "date": "2027-01-01T17:30:40.000Z",
-      "category": "Culture",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Evanescence-credit-Andreas-Lawen-CC-BY-SA-4.0.jpg",
-      "firstSeenAt": "2027-01-01T22:56:54.741Z",
-      "isNew": true,
-      "score": 88
+      "id": "s-f4dbb3b3",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "source": "NASA",
+      "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a bri",
+      "date": "2027-01-01T05:05:00.000Z",
+      "category": "Space",
+      "region": "Asia-Pacific",
+      "location": {
+        "name": "Washington, USA (NASA)",
+        "lat": 38.88,
+        "lon": -77.02
+      },
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg?w=2900&h=1813&fit=clip",
+      "firstSeenAt": "2027-01-01T14:00:20.749Z",
+      "isNew": false,
+      "score": 90
     },
     {
       "id": "s-868d8377",
@@ -260,44 +264,6 @@
       "score": 85
     },
     {
-      "id": "s-f4dbb3b3",
-      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
-      "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
-      "source": "NASA",
-      "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a bri",
-      "date": "2027-01-01T05:05:00.000Z",
-      "category": "Space",
-      "region": "Asia-Pacific",
-      "location": {
-        "name": "Washington, USA (NASA)",
-        "lat": 38.88,
-        "lon": -77.02
-      },
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg?w=2900&h=1813&fit=clip",
-      "firstSeenAt": "2027-01-01T14:00:20.749Z",
-      "isNew": false,
-      "score": 90
-    },
-    {
-      "id": "s-de527cdc",
-      "title": "2027 and Still Counting",
-      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
-      "source": "NASA",
-      "summary": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
-      "date": "2027-01-01T05:00:00.000Z",
-      "category": "Space",
-      "region": "Americas",
-      "location": {
-        "name": "Washington, USA (NASA)",
-        "lat": 38.88,
-        "lon": -77.02
-      },
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg?w=1440&h=600&fit=clip",
-      "firstSeenAt": "2027-01-01T14:00:20.749Z",
-      "isNew": false,
-      "score": 82
-    },
-    {
       "id": "s-03b2f478",
       "title": "Private Landowners in South Africa's 'Flower Kingdom' Volunteer Their Properties to Conservation",
       "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
@@ -317,19 +283,53 @@
       "score": 97
     },
     {
-      "id": "s-2c1894c1",
-      "title": "Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman's Beloved Dog Home",
-      "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+      "id": "s-021e21f7",
+      "title": "Middle School's Mini-Sailboat Project 'Mr. Boat-Jangles' Completes 197-day Trip, Lands in England",
+      "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
       "source": "Good News Network",
-      "summary": "A woman's lost dog in the Adirondacks captured the hearts of his rescuers after a 3-week goose chase that saw him play homewrecker among a family of coyotes. Tucker just has that about him: one look into the gentle eyes of this border collie-black Lab mix is all it takes—whether ",
-      "date": "2026-12-31T12:30:33.000Z",
-      "category": "Wildlife",
+      "summary": "A London family was surprised to find what looked like a miniature boat as they walked along the beach in Cornwall. Examining the deck, they found contact information that put them in touch with a North Carolina middle school called Newport. Its students had built the mini craft,",
+      "date": "2027-01-01T12:00:17.000Z",
+      "category": "Culture",
+      "region": "Americas",
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54,
+        "lon": -2
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/credit-Farrelly-family-photo.jpg",
+      "firstSeenAt": "2027-01-01T14:00:20.749Z",
+      "isNew": false,
+      "score": 88
+    },
+    {
+      "id": "s-fd2bfb2c",
+      "title": "Teaching Himself, Passionate Teen Leads Effort to Repair Town's 136-year-old Church Organ",
+      "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+      "source": "Good News Network",
+      "summary": "A 16-year-old student has helped bring a 136-year-old church organ back to life, restoring music to a Tennessee congregation that had gone years without hearing it during services. Dominic Botea wasn't pawing around in guts of Bell Buckle United Methodist Church's broken organ be",
+      "date": "2027-01-01T14:00:39.000Z",
+      "category": "Culture",
       "region": "Global",
       "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Tammy-Larabee-supplied-to-Spectrum-News.jpg",
-      "firstSeenAt": "2026-12-31T13:33:04.661Z",
-      "isNew": false,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/church-organ-piano-player-music-unsplash-e1798795834945.jpg",
+      "firstSeenAt": "2027-01-01T22:56:54.741Z",
+      "isNew": true,
       "score": 85
+    },
+    {
+      "id": "s-ef609215",
+      "title": "Evanescence Raises More Than $500,000 for Charity with its 2026 Tour",
+      "url": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
+      "source": "Good News Network",
+      "summary": "Evanescence and its fans raised more than $500,000 on tour in 2026, with a donation from every concert ticket going to people dealing with serious illness and humanitarian emergencies. The Grammy-winning rock band, led by singer Amy Lee, announced the total and thanked its fans o",
+      "date": "2027-01-01T17:30:40.000Z",
+      "category": "Culture",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Evanescence-credit-Andreas-Lawen-CC-BY-SA-4.0.jpg",
+      "firstSeenAt": "2027-01-01T22:56:54.741Z",
+      "isNew": true,
+      "score": 88
     },
     {
       "id": "s-ac9e5750",
@@ -349,21 +349,6 @@
       "firstSeenAt": "2026-12-31T13:33:04.661Z",
       "isNew": false,
       "score": 88
-    },
-    {
-      "id": "s-c8d7925a",
-      "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
-      "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
-      "source": "Good News Network",
-      "summary": "Since 1901, tree species from around the world have become markedly more efficient at performing photosynthesis, the process by which carbon dioxide is taken in through a plant's leaves. By measuring over 100 years of tree-ring data across 144 tree species from 500 different fore",
-      "date": "2026-12-31T14:00:15.000Z",
-      "category": "Climate",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Tree-rings-photo-by-Andrew-Merschel-OSU.jpg",
-      "firstSeenAt": "2026-12-31T22:53:36.537Z",
-      "isNew": false,
-      "score": 94
     },
     {
       "id": "s-2ed6fb55",
@@ -404,53 +389,38 @@
       "score": 86
     },
     {
-      "id": "s-3984a4cc",
-      "title": "From past-due to forgiven: inside North Carolina’s massive medical debt reset",
-      "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
-      "date": "2026-12-31T00:00:54.000Z",
-      "category": "Health",
+      "id": "s-34babaa6",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "source": "NASA",
+      "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a br",
+      "date": "2026-12-31T05:05:00.000Z",
+      "category": "Space",
       "region": "Americas",
       "location": {
-        "name": "North Carolina, USA",
-        "lat": 35.76,
-        "lon": -79.02
+        "name": "Washington, USA (NASA)",
+        "lat": 38.88,
+        "lon": -77.02
       },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/11-5.png",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
       "firstSeenAt": "2026-12-31T13:33:04.661Z",
       "isNew": false,
-      "score": 86
+      "score": 90
     },
     {
-      "id": "s-fd2bfb2c",
-      "title": "Teaching Himself, Passionate Teen Leads Effort to Repair Town's 136-year-old Church Organ",
-      "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+      "id": "s-2c1894c1",
+      "title": "Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman's Beloved Dog Home",
+      "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
       "source": "Good News Network",
-      "summary": "A 16-year-old student has helped bring a 136-year-old church organ back to life, restoring music to a Tennessee congregation that had gone years without hearing it during services. Dominic Botea wasn't pawing around in guts of Bell Buckle United Methodist Church's broken organ be",
-      "date": "2027-01-01T14:00:39.000Z",
-      "category": "Culture",
+      "summary": "A woman's lost dog in the Adirondacks captured the hearts of his rescuers after a 3-week goose chase that saw him play homewrecker among a family of coyotes. Tucker just has that about him: one look into the gentle eyes of this border collie-black Lab mix is all it takes—whether ",
+      "date": "2026-12-31T12:30:33.000Z",
+      "category": "Wildlife",
       "region": "Global",
       "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/church-organ-piano-player-music-unsplash-e1798795834945.jpg",
-      "firstSeenAt": "2027-01-01T22:56:54.741Z",
-      "isNew": true,
-      "score": 85
-    },
-    {
-      "id": "s-bcb59f8b",
-      "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
-      "source": "ScienceDaily",
-      "summary": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
-      "date": "2026-12-31T04:05:50.000Z",
-      "category": "Science",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/biological-aging-eye-clock.webp",
-      "firstSeenAt": "2026-12-31T22:53:36.537Z",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Tammy-Larabee-supplied-to-Spectrum-News.jpg",
+      "firstSeenAt": "2026-12-31T13:33:04.661Z",
       "isNew": false,
-      "score": 89
+      "score": 85
     },
     {
       "id": "s-ceb046ab",
@@ -472,23 +442,68 @@
       "score": 89
     },
     {
-      "id": "s-34babaa6",
-      "title": "APOD: 2026 December 31 – A Year of Launches",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
-      "source": "NASA",
-      "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a br",
-      "date": "2026-12-31T05:05:00.000Z",
-      "category": "Space",
+      "id": "s-3984a4cc",
+      "title": "From past-due to forgiven: inside North Carolina’s massive medical debt reset",
+      "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
+      "date": "2026-12-31T00:00:54.000Z",
+      "category": "Health",
       "region": "Americas",
       "location": {
-        "name": "Washington, USA (NASA)",
-        "lat": 38.88,
-        "lon": -77.02
+        "name": "North Carolina, USA",
+        "lat": 35.76,
+        "lon": -79.02
       },
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/11-5.png",
       "firstSeenAt": "2026-12-31T13:33:04.661Z",
       "isNew": false,
-      "score": 90
+      "score": 83
+    },
+    {
+      "id": "s-28b50eaf",
+      "title": "Good News in History, December 31",
+      "url": "https://www.goodnewsnetwork.org/events061231/",
+      "source": "Good News Network",
+      "summary": "32 years ago today, a strange thing occurred, that isn't exactly good news, but certainly will make a person think \"huh.\" On Kiribati, the island nation in the South Pacific, December 31st, 1994, was skipped altogether as part of a reorganization of the oceanic islands according ",
+      "date": "2026-12-31T08:00:00.000Z",
+      "category": "Culture",
+      "region": "Asia-Pacific",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/12/Time-Zones-of-the-World.jpg",
+      "firstSeenAt": "2026-12-31T13:33:04.661Z",
+      "isNew": false,
+      "score": 85
+    },
+    {
+      "id": "s-c8d7925a",
+      "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
+      "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+      "source": "Good News Network",
+      "summary": "Since 1901, tree species from around the world have become markedly more efficient at performing photosynthesis, the process by which carbon dioxide is taken in through a plant's leaves. By measuring over 100 years of tree-ring data across 144 tree species from 500 different fore",
+      "date": "2026-12-31T14:00:15.000Z",
+      "category": "Climate",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Tree-rings-photo-by-Andrew-Merschel-OSU.jpg",
+      "firstSeenAt": "2026-12-31T22:53:36.537Z",
+      "isNew": false,
+      "score": 94
+    },
+    {
+      "id": "s-bcb59f8b",
+      "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+      "source": "ScienceDaily",
+      "summary": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
+      "date": "2026-12-31T04:05:50.000Z",
+      "category": "Science",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/biological-aging-eye-clock.webp",
+      "firstSeenAt": "2026-12-31T22:53:36.537Z",
+      "isNew": false,
+      "score": 89
     },
     {
       "id": "s-08259fff",
@@ -507,7 +522,7 @@
       "image": "https://www.optimistdaily.com/wp-content/uploads/10-12.png",
       "firstSeenAt": "2026-12-31T13:33:04.661Z",
       "isNew": false,
-      "score": 86
+      "score": 83
     },
     {
       "id": "s-2767e26e",
@@ -526,60 +541,7 @@
       "image": "https://www.optimistdaily.com/wp-content/uploads/12-4.png",
       "firstSeenAt": "2026-12-31T13:33:04.661Z",
       "isNew": false,
-      "score": 89
-    },
-    {
-      "id": "s-3eaf01de",
-      "title": "Baltimore reimagines what 911 can do, with $400 million to back it up",
-      "url": "https://www.optimistdaily.com/2026/12/baltimore-reimagines-what-911-can-do-with-400-million-to-back-it-up-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
-      "date": "2026-12-31T00:00:34.000Z",
-      "category": "Community",
-      "region": "Americas",
-      "location": {
-        "name": "United States",
-        "lat": 39.83,
-        "lon": -98.58
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/9-12.png",
-      "firstSeenAt": "2026-12-31T13:33:04.661Z",
-      "isNew": false,
       "score": 86
-    },
-    {
-      "id": "s-022db527",
-      "title": "Climate attribution science just changed the rules for fossil fuel lawsuits",
-      "url": "https://www.optimistdaily.com/2026/12/climate-attribution-science-just-changed-the-rules-for-fossil-fuel-lawsuits-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
-      "date": "2026-12-31T00:00:18.000Z",
-      "category": "Climate",
-      "region": "Americas",
-      "location": {
-        "name": "India",
-        "lat": 20.59,
-        "lon": 78.96
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/8-11.png",
-      "firstSeenAt": "2026-12-31T13:33:04.661Z",
-      "isNew": false,
-      "score": 89
-    },
-    {
-      "id": "s-aa265785",
-      "title": "Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti",
-      "url": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
-      "source": "Good Good Good",
-      "summary": "AutismCertified, a new online directory, was created by the parent of an autistic child to help other families navigate the world.",
-      "date": "2026-12-30T22:46:00.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b3588bc60cc5825c27e809f_6b3588bb42f6f301380651ba_new-years-eve-autism-certified-featured.webp",
-      "firstSeenAt": "2026-12-30T23:00:04.507Z",
-      "isNew": false,
-      "score": 84
     },
     {
       "id": "s-7f54bf69",
@@ -620,23 +582,38 @@
       "score": 84
     },
     {
-      "id": "s-8292a407",
-      "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
-      "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
-      "source": "Good News Network",
-      "summary": "Mark Allison has been running a half marathon every day since Jan. 1, raising about $10,300 for a hospice in memory of his family. He plans to complete his 365th straight run on New Year's Eve. Allison, an endurance runner from Bedlington in Northumberland, England, is known as '",
-      "date": "2026-12-30T16:46:42.000Z",
+      "id": "s-3eaf01de",
+      "title": "Baltimore reimagines what 911 can do, with $400 million to back it up",
+      "url": "https://www.optimistdaily.com/2026/12/baltimore-reimagines-what-911-can-do-with-400-million-to-back-it-up-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
+      "date": "2026-12-31T00:00:34.000Z",
       "category": "Community",
-      "region": "Europe",
+      "region": "Americas",
       "location": {
-        "name": "United Kingdom",
-        "lat": 54,
-        "lon": -2
+        "name": "United States",
+        "lat": 39.83,
+        "lon": -98.58
       },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Mark-Allison-on-Day-24-courtesy-of-Mark-Allison.jpeg",
+      "image": "https://www.optimistdaily.com/wp-content/uploads/9-12.png",
+      "firstSeenAt": "2026-12-31T13:33:04.661Z",
+      "isNew": false,
+      "score": 83
+    },
+    {
+      "id": "s-aa265785",
+      "title": "Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti",
+      "url": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
+      "source": "Good Good Good",
+      "summary": "AutismCertified, a new online directory, was created by the parent of an autistic child to help other families navigate the world.",
+      "date": "2026-12-30T22:46:00.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b3588bc60cc5825c27e809f_6b3588bb42f6f301380651ba_new-years-eve-autism-certified-featured.webp",
       "firstSeenAt": "2026-12-30T23:00:04.507Z",
       "isNew": false,
-      "score": 85
+      "score": 84
     },
     {
       "id": "s-0ea9414d",
@@ -669,6 +646,40 @@
       "score": 83
     },
     {
+      "id": "s-7331437d",
+      "title": "Life on Mars could be hiding just millimeters beneath the surface",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+      "source": "ScienceDaily",
+      "summary": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+      "date": "2026-12-30T15:49:22.000Z",
+      "category": "Space",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/mars-surface-hypolith-inset.webp",
+      "firstSeenAt": "2026-12-30T23:00:04.507Z",
+      "isNew": false,
+      "score": 83
+    },
+    {
+      "id": "s-8292a407",
+      "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
+      "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+      "source": "Good News Network",
+      "summary": "Mark Allison has been running a half marathon every day since Jan. 1, raising about $10,300 for a hospice in memory of his family. He plans to complete his 365th straight run on New Year's Eve. Allison, an endurance runner from Bedlington in Northumberland, England, is known as '",
+      "date": "2026-12-30T16:46:42.000Z",
+      "category": "Community",
+      "region": "Europe",
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54,
+        "lon": -2
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Mark-Allison-on-Day-24-courtesy-of-Mark-Allison.jpeg",
+      "firstSeenAt": "2026-12-30T23:00:04.507Z",
+      "isNew": false,
+      "score": 85
+    },
+    {
       "id": "s-74da19d9",
       "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
       "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
@@ -688,31 +699,16 @@
       "score": 91
     },
     {
-      "id": "s-28b50eaf",
-      "title": "Good News in History, December 31",
-      "url": "https://www.goodnewsnetwork.org/events061231/",
-      "source": "Good News Network",
-      "summary": "32 years ago today, a strange thing occurred, that isn't exactly good news, but certainly will make a person think \"huh.\" On Kiribati, the island nation in the South Pacific, December 31st, 1994, was skipped altogether as part of a reorganization of the oceanic islands according ",
-      "date": "2026-12-31T08:00:00.000Z",
-      "category": "Culture",
-      "region": "Asia-Pacific",
-      "location": null,
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/12/Time-Zones-of-the-World.jpg",
-      "firstSeenAt": "2026-12-31T13:33:04.661Z",
-      "isNew": false,
-      "score": 85
-    },
-    {
-      "id": "s-7331437d",
-      "title": "Life on Mars could be hiding just millimeters beneath the surface",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+      "id": "s-9fdfa66d",
+      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
       "source": "ScienceDaily",
-      "summary": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
-      "date": "2026-12-30T15:49:22.000Z",
-      "category": "Space",
+      "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like",
+      "date": "2026-12-30T13:40:21.000Z",
+      "category": "Health",
       "region": "Global",
       "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/mars-surface-hypolith-inset.webp",
+      "image": "https://www.sciencedaily.com/images/1920/vibrant-strawberry-plants-in-outdoor-field.webp",
       "firstSeenAt": "2026-12-30T23:00:04.507Z",
       "isNew": false,
       "score": 83
@@ -737,6 +733,40 @@
       "score": 85
     },
     {
+      "id": "s-ff56e01d",
+      "title": "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
+      "url": "https://www.optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
+      "date": "2026-12-30T00:00:53.000Z",
+      "category": "Health",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.optimistdaily.com/wp-content/uploads/12-3.png",
+      "firstSeenAt": "2026-12-30T13:15:06.781Z",
+      "isNew": false,
+      "score": 83
+    },
+    {
+      "id": "s-2defd549",
+      "title": "Good News in History, December 30",
+      "url": "https://www.goodnewsnetwork.org/events061230/",
+      "source": "Good News Network",
+      "summary": "161 years ago today, author and poet Rudyard Kipling, was born. Beloved for his children’s stories, he wrote The Jungle Book at age 29 after settling in Vermont. 8 years later he became the world’s youngest Nobel Prize laureate for literature. Born to British parents in India, hi",
+      "date": "2026-12-30T08:00:00.000Z",
+      "category": "Culture",
+      "region": "Europe",
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/12/Rudyard_Kipling_portrait.jpg",
+      "firstSeenAt": "2026-12-30T13:15:06.781Z",
+      "isNew": false,
+      "score": 82
+    },
+    {
       "id": "s-1d1ccbd4",
       "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
       "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
@@ -752,16 +782,39 @@
       "score": 85
     },
     {
-      "id": "s-ff56e01d",
-      "title": "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
-      "url": "https://www.optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2/",
+      "id": "s-022db527",
+      "title": "Climate attribution science just changed the rules for fossil fuel lawsuits",
+      "url": "https://www.optimistdaily.com/2026/12/climate-attribution-science-just-changed-the-rules-for-fossil-fuel-lawsuits-2/",
+      "source": "The Optimist Daily",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of the biggest electoral ",
+      "date": "2026-12-31T00:00:18.000Z",
+      "category": "Climate",
+      "region": "Americas",
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/8-11.png",
+      "firstSeenAt": "2026-12-31T13:33:04.661Z",
+      "isNew": false,
+      "score": 86
+    },
+    {
+      "id": "s-6e63e756",
+      "title": "Meet the Bioloon: the biodegradable balloon aiming for shelves by 2028",
+      "url": "https://www.optimistdaily.com/2026/12/meet-the-bioloon-the-biodegradable-balloon-aiming-for-shelves-by-2028-2/",
       "source": "The Optimist Daily",
       "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
-      "date": "2026-12-30T00:00:53.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.optimistdaily.com/wp-content/uploads/12-3.png",
+      "date": "2026-12-30T00:00:29.000Z",
+      "category": "Community",
+      "region": "Europe",
+      "location": {
+        "name": "London, UK",
+        "lat": 51.51,
+        "lon": -0.13
+      },
+      "image": "https://www.optimistdaily.com/wp-content/uploads/9-11.png",
       "firstSeenAt": "2026-12-30T13:15:06.781Z",
       "isNew": false,
       "score": 83
@@ -786,57 +839,23 @@
       "score": 83
     },
     {
-      "id": "s-9fdfa66d",
-      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
-      "source": "ScienceDaily",
-      "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like",
-      "date": "2026-12-30T13:40:21.000Z",
-      "category": "Health",
-      "region": "Global",
-      "location": null,
-      "image": "https://www.sciencedaily.com/images/1920/vibrant-strawberry-plants-in-outdoor-field.webp",
-      "firstSeenAt": "2026-12-30T23:00:04.507Z",
-      "isNew": false,
-      "score": 83
-    },
-    {
-      "id": "s-2defd549",
-      "title": "Good News in History, December 30",
-      "url": "https://www.goodnewsnetwork.org/events061230/",
-      "source": "Good News Network",
-      "summary": "161 years ago today, author and poet Rudyard Kipling, was born. Beloved for his children’s stories, he wrote The Jungle Book at age 29 after settling in Vermont. 8 years later he became the world’s youngest Nobel Prize laureate for literature. Born to British parents in India, hi",
-      "date": "2026-12-30T08:00:00.000Z",
-      "category": "Culture",
-      "region": "Europe",
-      "location": {
-        "name": "India",
-        "lat": 20.59,
-        "lon": 78.96
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/12/Rudyard_Kipling_portrait.jpg",
-      "firstSeenAt": "2026-12-30T13:15:06.781Z",
-      "isNew": false,
-      "score": 82
-    },
-    {
-      "id": "s-d7fcfb9d",
-      "title": "Yale will offer free tuition to families earning under $200,000 starting in 2026",
-      "url": "https://www.optimistdaily.com/2026/12/yale-will-offer-free-tuition-to-families-earning-under-200000-starting-in-2026-2/",
+      "id": "s-a8e90992",
+      "title": "How paying people to protect a rainforest is rewriting colonial history on a tiny African island",
+      "url": "https://www.optimistdaily.com/2026/12/how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-history-on-a-tiny-african-island-2/",
       "source": "The Optimist Daily",
       "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
-      "date": "2026-12-30T00:00:14.000Z",
-      "category": "Community",
-      "region": "Global",
+      "date": "2026-12-30T00:00:11.000Z",
+      "category": "Culture",
+      "region": "Africa",
       "location": {
-        "name": "Boston, USA",
-        "lat": 42.36,
-        "lon": -71.06
+        "name": "Africa",
+        "lat": 4,
+        "lon": 20
       },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/8-10.png",
-      "firstSeenAt": "2026-12-30T13:15:06.781Z",
-      "isNew": false,
-      "score": 86
+      "image": "https://www.optimistdaily.com/wp-content/uploads/11-4.png",
+      "firstSeenAt": "2027-01-02T03:46:56.488Z",
+      "isNew": true,
+      "score": 83
     },
     {
       "id": "s-f82c85ef",
@@ -852,40 +871,6 @@
       "firstSeenAt": "2026-12-29T22:53:46.981Z",
       "isNew": false,
       "score": 80
-    },
-    {
-      "id": "s-6e63e756",
-      "title": "Meet the Bioloon: the biodegradable balloon aiming for shelves by 2028",
-      "url": "https://www.optimistdaily.com/2026/12/meet-the-bioloon-the-biodegradable-balloon-aiming-for-shelves-by-2028-2/",
-      "source": "The Optimist Daily",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet at once. Read together, t",
-      "date": "2026-12-30T00:00:29.000Z",
-      "category": "Community",
-      "region": "Europe",
-      "location": {
-        "name": "London, UK",
-        "lat": 51.51,
-        "lon": -0.13
-      },
-      "image": "https://www.optimistdaily.com/wp-content/uploads/9-11.png",
-      "firstSeenAt": "2026-12-30T13:15:06.781Z",
-      "isNew": false,
-      "score": 83
-    },
-    {
-      "id": "s-38f56d23",
-      "title": "The reality of living with OCD, and why we should talk about it more",
-      "url": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
-      "source": "Good Good Good",
-      "summary": "Author Meghan Cook was diagnosed with Checking and Harm OCD at age 21 and has lived with the daily realities of the disorder for over a decade.",
-      "date": "2026-12-29T20:41:00.000Z",
-      "category": "Community",
-      "region": "Global",
-      "location": null,
-      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b341a9561df785cc98539b3_6b341a94351191bbb37540ef_obsessive-compulsive-disorder-finding-relief-intrusive-thoughts-featured.webp",
-      "firstSeenAt": "2026-12-29T22:53:46.981Z",
-      "isNew": false,
-      "score": 84
     },
     {
       "id": "s-0e3c0fe9",
@@ -907,6 +892,21 @@
       "score": 86
     },
     {
+      "id": "s-38f56d23",
+      "title": "The reality of living with OCD, and why we should talk about it more",
+      "url": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
+      "source": "Good Good Good",
+      "summary": "Author Meghan Cook was diagnosed with Checking and Harm OCD at age 21 and has lived with the daily realities of the disorder for over a decade.",
+      "date": "2026-12-29T20:41:00.000Z",
+      "category": "Community",
+      "region": "Global",
+      "location": null,
+      "image": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b341a9561df785cc98539b3_6b341a94351191bbb37540ef_obsessive-compulsive-disorder-finding-relief-intrusive-thoughts-featured.webp",
+      "firstSeenAt": "2026-12-29T22:53:46.981Z",
+      "isNew": false,
+      "score": 84
+    },
+    {
       "id": "s-10847faa",
       "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
       "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
@@ -926,6 +926,21 @@
       "score": 82
     },
     {
+      "id": "s-c5557adf",
+      "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+      "source": "ScienceDaily",
+      "summary": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with oth",
+      "date": "2026-12-29T15:02:37.000Z",
+      "category": "Wildlife",
+      "region": "Global",
+      "location": null,
+      "image": "https://www.sciencedaily.com/images/1920/velociraptor-mongoliensis.webp",
+      "firstSeenAt": "2027-01-02T03:46:56.488Z",
+      "isNew": true,
+      "score": 86
+    },
+    {
       "id": "s-258295e0",
       "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
       "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
@@ -939,25 +954,6 @@
       "firstSeenAt": "2026-12-29T22:53:46.981Z",
       "isNew": false,
       "score": 83
-    },
-    {
-      "id": "s-73c8038c",
-      "title": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
-      "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
-      "source": "Good News Network",
-      "summary": "A new portable, low-cost incubator, has saved thousands of preterm infants in countries like India and Senegal since the design was commercialized some years ago. It was built specifically to address the three largest obstacles for hospitals in low and middle-income countries to ",
-      "date": "2026-12-29T14:00:45.000Z",
-      "category": "Culture",
-      "region": "Africa",
-      "location": {
-        "name": "United States",
-        "lat": 39.83,
-        "lon": -98.58
-      },
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-bank-of-IncuNests-in-Togo-credit-Medical-Open-World-e1798536153982.jpg",
-      "firstSeenAt": "2026-12-29T22:53:46.981Z",
-      "isNew": false,
-      "score": 85
     }
   ]
 }
